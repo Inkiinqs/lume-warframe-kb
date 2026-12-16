@@ -1,26 +1,14 @@
 {
-    "id":  "activity.eris-mortem-isos",
-    "name":  "Isos (Eris Mortem)",
-    "category":  "activity",
-    "subCategory":  "node",
-    "aliases":  [
-                    "SolNode162",
-                    "Isos"
-                ],
-    "summary":  "Mission node on Eris Mortem.",
     "description":  "Mission node on Eris Mortem.",
-    "stats":  {
-                  "masteryReq":  0,
-                  "minEnemyLevel":  32,
-                  "maxEnemyLevel":  36,
-                  "systemIndex":  10,
-                  "missionIndex":  5,
-                  "factionIndex":  2,
-                  "nodeType":  0
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-activities.json"
+                    }
+                ],
+    "name":  "Isos (Eris Mortem)",
+    "subCategory":  "node",
     "mechanics":  {
-                      "type":  "Node",
-                      "systemName":  "Eris Mortem",
                       "drops":  [
                                     {
                                         "location":  "Orokin Storage Container (Level 76 - 100)",
@@ -514,27 +502,39 @@
                                         "chance":  88.44,
                                         "rarity":  "Uncommon"
                                     }
-                                ]
+                                ],
+                      "systemName":  "Eris Mortem",
+                      "type":  "Node"
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
+    "notes":  [
+                  "Normalized from static import source.",
+                  "Converted from WFCD Node.json."
+              ],
+    "aliases":  [
+                    "SolNode162",
+                    "Isos"
+                ],
     "tags":  [
                  "activity",
                  "node",
                  "eris-mortem"
              ],
-    "notes":  [
-                  "Normalized from static import source.",
-                  "Converted from WFCD Node.json."
-              ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-activities.json"
-                    }
-                ]
+    "category":  "activity",
+    "relationships":  [
+
+                      ],
+    "id":  "activity.eris-mortem-isos",
+    "release":  {
+
+                },
+    "summary":  "Mission node on Eris Mortem.",
+    "stats":  {
+                  "missionIndex":  5,
+                  "factionIndex":  2,
+                  "nodeType":  0,
+                  "masteryReq":  0,
+                  "minEnemyLevel":  32,
+                  "maxEnemyLevel":  36,
+                  "systemIndex":  10
+              }
 }

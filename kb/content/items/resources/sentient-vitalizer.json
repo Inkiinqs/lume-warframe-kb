@@ -1,25 +1,27 @@
 {
-    "id":  "resource.sentient-vitalizer",
-    "name":  "Sentient Vitalizer",
-    "category":  "resource",
-    "subCategory":  "resource",
-    "aliases":  [
-                    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer"
-                ],
-    "summary":  "The perfect vitality source for the Sentient on the go. Provides a top-up to flagging energy cells. Can easily be jury-rigged into a power source for other projects.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
     "description":  "The perfect vitality source for the Sentient on the go. Provides a top-up to flagging energy cells. Can easily be jury-rigged into a power source for other projects.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
-    "stats":  {
-                  "type":  "Resource",
-                  "tradable":  false,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-resources.json"
+                    }
+                ],
+    "name":  "Sentient Vitalizer",
+    "subCategory":  "resource",
     "mechanics":  {
+                      "wiki":  {
+                                   "thumbnail":  null,
+                                   "url":  null,
+                                   "imageName":  "TauFornaxResourceSentientVitalizer.png",
+                                   "available":  null
+                               },
+                      "drops":  [
+                                    null
+                                ],
                       "crafting":  {
-                                       "buildPrice":  null,
                                        "buildTime":  null,
-                                       "skipBuildTimePrice":  null,
+                                       "buildPrice":  null,
                                        "buildQuantity":  null,
-                                       "consumeOnBuild":  null,
                                        "components":  [
                                                           {
                                                               "name":  null,
@@ -31,35 +33,33 @@
                                                                             null
                                                                         ]
                                                           }
-                                                      ]
-                                   },
-                      "drops":  [
-                                    null
-                                ],
-                      "wiki":  {
-                                   "available":  null,
-                                   "url":  null,
-                                   "thumbnail":  null,
-                                   "imageName":  "TauFornaxResourceSentientVitalizer.png"
-                               }
+                                                      ],
+                                       "skipBuildTimePrice":  null,
+                                       "consumeOnBuild":  null
+                                   }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "resource"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Resources.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-resources.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer"
+                ],
+    "tags":  [
+                 "resource"
+             ],
+    "category":  "resource",
+    "relationships":  [
+
+                      ],
+    "id":  "resource.sentient-vitalizer",
+    "release":  {
+
+                },
+    "summary":  "The perfect vitality source for the Sentient on the go. Provides a top-up to flagging energy cells. Can easily be jury-rigged into a power source for other projects.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
+    "stats":  {
+                  "tradable":  false,
+                  "type":  "Resource",
+                  "masterable":  false
+              }
 }

@@ -1,41 +1,19 @@
 {
-    "id":  "mod.caustic-bloodlust",
-    "name":  "Caustic Bloodlust",
-    "category":  "mod",
-    "subCategory":  "claws",
-    "aliases":  [
-                    "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowCorrosiveEventMeleeMod"
-                ],
-    "summary":  "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive +10% Attack Speed",
     "description":  "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive +10% Attack Speed",
-    "stats":  {
-                  "polarity":  "madurai",
-                  "rarity":  "Rare",
-                  "baseDrain":  4,
-                  "fusionLimit":  3,
-                  "compatName":  "Claws",
-                  "tradable":  true,
-                  "transmutable":  false,
-                  "masterable":  false,
-                  "isPrime":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
+                    }
+                ],
+    "name":  "Caustic Bloodlust",
+    "subCategory":  "claws",
     "mechanics":  {
-                      "type":  "Companion Mod",
-                      "levelStats":  [
-                                         "+15% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
-                                         "+2.5% Attack Speed",
-                                         "+30% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
-                                         "+5% Attack Speed",
-                                         "+45% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
-                                         "+7.5% Attack Speed",
-                                         "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
-                                         "+10% Attack Speed"
-                                     ],
                       "topRankStats":  [
                                            "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
                                            "+10% Attack Speed"
                                        ],
-                      "isAugment":  null,
+                      "type":  "Companion Mod",
                       "drops":  [
                                     {
                                         "location":  "Sump Captor",
@@ -56,41 +34,63 @@
                                         "rarity":  "Uncommon"
                                     }
                                 ],
+                      "isAugment":  null,
+                      "levelStats":  [
+                                         "+15% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
+                                         "+2.5% Attack Speed",
+                                         "+30% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
+                                         "+5% Attack Speed",
+                                         "+45% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
+                                         "+7.5% Attack Speed",
+                                         "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
+                                         "+10% Attack Speed"
+                                     ],
                       "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Caustic_Bloodlust",
                                    "thumbnail":  null,
-                                   "imageName":  "KubrowCorrosiveEventMeleeMod.jpg"
+                                   "url":  "https://wiki.warframe.com/w/Caustic_Bloodlust",
+                                   "imageName":  "KubrowCorrosiveEventMeleeMod.jpg",
+                                   "available":  true
                                }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "mod"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Mods.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowCorrosiveEventMeleeMod"
+                ],
+    "tags":  [
+                 "mod"
+             ],
+    "category":  "mod",
+    "relationships":  [
+
+                      ],
+    "id":  "mod.caustic-bloodlust",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive +10% Attack Speed",
+    "stats":  {
+                  "baseDrain":  4,
+                  "tradable":  true,
+                  "compatName":  "Claws",
+                  "masterable":  false,
+                  "polarity":  "madurai",
+                  "fusionLimit":  3,
+                  "isPrime":  false,
+                  "rarity":  "Rare",
+                  "transmutable":  false
+              }
 }

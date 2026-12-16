@@ -1,25 +1,27 @@
 {
-    "id":  "resource.taufornaxdogtagbase",
-    "name":  "Taufornaxdogtagbase",
-    "category":  "resource",
-    "subCategory":  "resource",
-    "aliases":  [
-                    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase"
-                ],
-    "summary":  "Taufornaxdogtagbase imported from WFCD static data.",
     "description":  "",
-    "stats":  {
-                  "type":  "Resource",
-                  "tradable":  false,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-resources.json"
+                    }
+                ],
+    "name":  "Taufornaxdogtagbase",
+    "subCategory":  "resource",
     "mechanics":  {
+                      "wiki":  {
+                                   "thumbnail":  null,
+                                   "url":  null,
+                                   "imageName":  "GenericComponent.png",
+                                   "available":  null
+                               },
+                      "drops":  [
+                                    null
+                                ],
                       "crafting":  {
-                                       "buildPrice":  null,
                                        "buildTime":  null,
-                                       "skipBuildTimePrice":  null,
+                                       "buildPrice":  null,
                                        "buildQuantity":  null,
-                                       "consumeOnBuild":  null,
                                        "components":  [
                                                           {
                                                               "name":  null,
@@ -31,35 +33,33 @@
                                                                             null
                                                                         ]
                                                           }
-                                                      ]
-                                   },
-                      "drops":  [
-                                    null
-                                ],
-                      "wiki":  {
-                                   "available":  null,
-                                   "url":  null,
-                                   "thumbnail":  null,
-                                   "imageName":  "GenericComponent.png"
-                               }
+                                                      ],
+                                       "skipBuildTimePrice":  null,
+                                       "consumeOnBuild":  null
+                                   }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "resource"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Resources.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-resources.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagBase"
+                ],
+    "tags":  [
+                 "resource"
+             ],
+    "category":  "resource",
+    "relationships":  [
+
+                      ],
+    "id":  "resource.taufornaxdogtagbase",
+    "release":  {
+
+                },
+    "summary":  "Taufornaxdogtagbase imported from WFCD static data.",
+    "stats":  {
+                  "tradable":  false,
+                  "type":  "Resource",
+                  "masterable":  false
+              }
 }

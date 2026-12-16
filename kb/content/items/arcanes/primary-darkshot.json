@@ -1,20 +1,23 @@
 {
-    "id":  "arcane.primary-darkshot",
-    "name":  "Primary Darkshot",
-    "category":  "arcane",
-    "subCategory":  "primary-arcane",
-    "aliases":  [
-                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/DamageOGWhileInvisIncreaseCrit"
-                ],
-    "summary":  "On Player Invisible upon damaging Overguard: +300% Critical Chance for 24 seconds.",
     "description":  "On Player Invisible upon damaging Overguard: +300% Critical Chance for 24 seconds.",
-    "stats":  {
-                  "rarity":  "Rare",
-                  "tradable":  true,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
+                    }
+                ],
+    "name":  "Primary Darkshot",
+    "subCategory":  "primary-arcane",
     "mechanics":  {
-                      "type":  "Primary Arcane",
+                      "wiki":  {
+                                   "thumbnail":  "https://wiki.warframe.com/images/PrimaryDarkshot.png?e00e7",
+                                   "url":  "https://wiki.warframe.com/w/Primary_Darkshot",
+                                   "imageName":  "ArcaneTauH.png",
+                                   "available":  true
+                               },
+                      "topRankStats":  [
+                                           "On Player Invisible upon damaging Overguard: +300% Critical Chance for 24 seconds."
+                                       ],
                       "levelStats":  [
                                          "On Player Invisible upon damaging Overguard: +50% Critical Chance for 4 seconds.",
                                          "On Player Invisible upon damaging Overguard: +100% Critical Chance for 8 seconds.",
@@ -23,9 +26,7 @@
                                          "On Player Invisible upon damaging Overguard: +250% Critical Chance for 20 seconds.",
                                          "On Player Invisible upon damaging Overguard: +300% Critical Chance for 24 seconds."
                                      ],
-                      "topRankStats":  [
-                                           "On Player Invisible upon damaging Overguard: +300% Critical Chance for 24 seconds."
-                                       ],
+                      "type":  "Primary Arcane",
                       "drops":  [
                                     {
                                         "location":  "Perita/Garnet (Assassination)",
@@ -87,32 +88,31 @@
                                         "chance":  7.55,
                                         "rarity":  "Rare"
                                     }
-                                ],
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Primary_Darkshot",
-                                   "thumbnail":  null,
-                                   "imageName":  "ArcaneTauH.png"
-                               }
+                                ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "arcane",
-                 "primary-arcane"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Arcanes.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/DamageOGWhileInvisIncreaseCrit"
+                ],
+    "tags":  [
+                 "arcane",
+                 "primary-arcane"
+             ],
+    "category":  "arcane",
+    "relationships":  [
+
+                      ],
+    "id":  "arcane.primary-darkshot",
+    "release":  {
+
+                },
+    "summary":  "On Player Invisible upon damaging Overguard: +300% Critical Chance for 24 seconds.",
+    "stats":  {
+                  "tradable":  true,
+                  "rarity":  "Rare",
+                  "masterable":  false
+              }
 }

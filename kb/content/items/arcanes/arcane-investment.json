@@ -1,20 +1,24 @@
 {
-    "id":  "arcane.arcane-investment",
-    "name":  "Arcane Investment",
-    "category":  "arcane",
-    "subCategory":  "warframe-arcane",
-    "aliases":  [
-                    "/Lotus/Upgrades/CosmeticEnhancers/Utility/EnergyPickupIncreaseMaxEnergy"
-                ],
-    "summary":  "On Energy Pickup: increases max Energy by 12, max 600.\\n+1 Arcane Revive +1 Arcane Revive",
     "description":  "On Energy Pickup: increases max Energy by 12, max 600.\\n+1 Arcane Revive +1 Arcane Revive",
-    "stats":  {
-                  "rarity":  "Rare",
-                  "tradable":  true,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
+                    }
+                ],
+    "name":  "Arcane Investment",
+    "subCategory":  "warframe-arcane",
     "mechanics":  {
-                      "type":  "Warframe Arcane",
+                      "wiki":  {
+                                   "thumbnail":  "https://wiki.warframe.com/images/ArcaneInvestment.png?3c5d9",
+                                   "url":  "https://wiki.warframe.com/w/Arcane_Investment",
+                                   "imageName":  "ArcaneTauA.png",
+                                   "available":  true
+                               },
+                      "topRankStats":  [
+                                           "On Energy Pickup: increases max Energy by 12, max 600.\\n+1 Arcane Revive",
+                                           "+1 Arcane Revive"
+                                       ],
                       "levelStats":  [
                                          "On Energy Pickup: increases max Energy by 2, max 100.",
                                          "On Energy Pickup: increases max Energy by 4, max 200.",
@@ -26,10 +30,7 @@
                                          "On Energy Pickup: increases max Energy by 12, max 600.\\n+1 Arcane Revive",
                                          "+1 Arcane Revive"
                                      ],
-                      "topRankStats":  [
-                                           "On Energy Pickup: increases max Energy by 12, max 600.\\n+1 Arcane Revive",
-                                           "+1 Arcane Revive"
-                                       ],
+                      "type":  "Warframe Arcane",
                       "drops":  [
                                     {
                                         "location":  "Hokra-Ruuv (Level 0 - 100)",
@@ -61,32 +62,31 @@
                                         "chance":  20,
                                         "rarity":  "Uncommon"
                                     }
-                                ],
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Arcane_Investment",
-                                   "thumbnail":  null,
-                                   "imageName":  "ArcaneTauA.png"
-                               }
+                                ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "arcane",
-                 "warframe-arcane"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Arcanes.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/CosmeticEnhancers/Utility/EnergyPickupIncreaseMaxEnergy"
+                ],
+    "tags":  [
+                 "arcane",
+                 "warframe-arcane"
+             ],
+    "category":  "arcane",
+    "relationships":  [
+
+                      ],
+    "id":  "arcane.arcane-investment",
+    "release":  {
+
+                },
+    "summary":  "On Energy Pickup: increases max Energy by 12, max 600.\\n+1 Arcane Revive +1 Arcane Revive",
+    "stats":  {
+                  "tradable":  true,
+                  "rarity":  "Rare",
+                  "masterable":  false
+              }
 }

@@ -1,25 +1,27 @@
 {
-    "id":  "activity.quest-tau",
-    "name":  "Tau",
-    "category":  "activity",
-    "subCategory":  "quest",
-    "aliases":  [
-                    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyChain"
-                ],
-    "summary":  "The search for Albrecht has finally led to the shores of Tau. At dreadful cost, Praghasa has opened the path. The ultimate step awaits.",
     "description":  "The search for Albrecht has finally led to the shores of Tau. At dreadful cost, Praghasa has opened the path. The ultimate step awaits.",
-    "stats":  {
-                  "tradable":  false,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-activities.json"
+                    }
+                ],
+    "name":  "Tau",
+    "subCategory":  "quest",
     "mechanics":  {
-                      "type":  "Key",
+                      "wiki":  {
+                                   "thumbnail":  null,
+                                   "url":  null,
+                                   "imageName":  "TauQuestKeyChain.png",
+                                   "available":  null
+                               },
+                      "drops":  [
+                                    null
+                                ],
                       "crafting":  {
-                                       "buildPrice":  null,
                                        "buildTime":  null,
-                                       "skipBuildTimePrice":  null,
+                                       "buildPrice":  null,
                                        "buildQuantity":  null,
-                                       "consumeOnBuild":  null,
                                        "components":  [
                                                           {
                                                               "name":  null,
@@ -31,36 +33,34 @@
                                                                             null
                                                                         ]
                                                           }
-                                                      ]
+                                                      ],
+                                       "skipBuildTimePrice":  null,
+                                       "consumeOnBuild":  null
                                    },
-                      "drops":  [
-                                    null
-                                ],
-                      "wiki":  {
-                                   "available":  null,
-                                   "url":  null,
-                                   "thumbnail":  null,
-                                   "imageName":  "TauQuestKeyChain.png"
-                               }
+                      "type":  "Key"
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "activity",
-                 "quest"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Quests.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-activities.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyChain"
+                ],
+    "tags":  [
+                 "activity",
+                 "quest"
+             ],
+    "category":  "activity",
+    "relationships":  [
+
+                      ],
+    "id":  "activity.quest-tau",
+    "release":  {
+
+                },
+    "summary":  "The search for Albrecht has finally led to the shores of Tau. At dreadful cost, Praghasa has opened the path. The ultimate step awaits.",
+    "stats":  {
+                  "tradable":  false,
+                  "masterable":  false
+              }
 }

@@ -1,74 +1,74 @@
 {
-    "id":  "mod.undying-rampage",
-    "name":  "Undying Rampage",
-    "category":  "mod",
-    "subCategory":  "inaros",
-    "aliases":  [
-                    "/Lotus/Powersuits/Sandman/SandmanPassiveAugmentCard"
-                ],
-    "summary":  "Passive Augment: on Melee Kill, Inaros sacrifices \u003cLOWER_IS_BETTER\u003e2% Max Health to gain 20% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed.",
     "description":  "Passive Augment: on Melee Kill, Inaros sacrifices \u003cLOWER_IS_BETTER\u003e2% Max Health to gain 20% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed.",
-    "stats":  {
-                  "polarity":  "zenurik",
-                  "rarity":  "Rare",
-                  "baseDrain":  6,
-                  "fusionLimit":  3,
-                  "compatName":  "Inaros",
-                  "tradable":  true,
-                  "transmutable":  false,
-                  "masterable":  false,
-                  "isPrime":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
+                    }
+                ],
+    "name":  "Undying Rampage",
+    "subCategory":  "inaros",
     "mechanics":  {
+                      "topRankStats":  [
+                                           "Passive Augment: on Melee Kill, Inaros sacrifices \u003cLOWER_IS_BETTER\u003e2% Max Health to gain 20% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed."
+                                       ],
                       "type":  "Warframe Mod",
+                      "drops":  [
+                                    null
+                                ],
+                      "isAugment":  true,
                       "levelStats":  [
                                          "Passive Augment: on Melee Kill, Inaros sacrifices \u003cLOWER_IS_BETTER\u003e2% Max Health to gain 10% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed.",
                                          "Passive Augment: on Melee Kill, Inaros sacrifices \u003cLOWER_IS_BETTER\u003e2% Max Health to gain 13% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed.",
                                          "Passive Augment: on Melee Kill, Inaros sacrifices \u003cLOWER_IS_BETTER\u003e2% Max Health to gain 16% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed.",
                                          "Passive Augment: on Melee Kill, Inaros sacrifices \u003cLOWER_IS_BETTER\u003e2% Max Health to gain 20% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed."
                                      ],
-                      "topRankStats":  [
-                                           "Passive Augment: on Melee Kill, Inaros sacrifices \u003cLOWER_IS_BETTER\u003e2% Max Health to gain 20% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed."
-                                       ],
-                      "isAugment":  true,
-                      "drops":  [
-                                    null
-                                ],
                       "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Undying_Rampage",
                                    "thumbnail":  "https://wiki.warframe.com/images/UndyingRampageMod.png?d54b8",
-                                   "imageName":  "SandmanPassiveAugmentCard.jpg"
+                                   "url":  "https://wiki.warframe.com/w/Undying_Rampage",
+                                   "imageName":  "SandmanPassiveAugmentCard.jpg",
+                                   "available":  true
                                }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "mod"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Mods.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Powersuits/Sandman/SandmanPassiveAugmentCard"
+                ],
+    "tags":  [
+                 "mod"
+             ],
+    "category":  "mod",
+    "relationships":  [
+
+                      ],
+    "id":  "mod.undying-rampage",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "Passive Augment: on Melee Kill, Inaros sacrifices \u003cLOWER_IS_BETTER\u003e2% Max Health to gain 20% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed.",
+    "stats":  {
+                  "baseDrain":  6,
+                  "tradable":  true,
+                  "compatName":  "Inaros",
+                  "masterable":  false,
+                  "polarity":  "zenurik",
+                  "fusionLimit":  3,
+                  "isPrime":  false,
+                  "rarity":  "Rare",
+                  "transmutable":  false
+              }
 }

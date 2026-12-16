@@ -1,25 +1,27 @@
 {
-    "id":  "resource.universal-amniotika",
-    "name":  "Universal Amniotika",
-    "category":  "resource",
-    "subCategory":  "resource",
-    "aliases":  [
-                    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika"
-                ],
-    "summary":  "Used both in the gestation of Hunhullus-scale entities and the production of Neolysts, this fluid sustains and empowers developing Sentient lifeforms.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
     "description":  "Used both in the gestation of Hunhullus-scale entities and the production of Neolysts, this fluid sustains and empowers developing Sentient lifeforms.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
-    "stats":  {
-                  "type":  "Resource",
-                  "tradable":  false,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-resources.json"
+                    }
+                ],
+    "name":  "Universal Amniotika",
+    "subCategory":  "resource",
     "mechanics":  {
+                      "wiki":  {
+                                   "thumbnail":  null,
+                                   "url":  null,
+                                   "imageName":  "TauFornaxResourceUniversalAmniotika.png",
+                                   "available":  null
+                               },
+                      "drops":  [
+                                    null
+                                ],
                       "crafting":  {
-                                       "buildPrice":  null,
                                        "buildTime":  null,
-                                       "skipBuildTimePrice":  null,
+                                       "buildPrice":  null,
                                        "buildQuantity":  null,
-                                       "consumeOnBuild":  null,
                                        "components":  [
                                                           {
                                                               "name":  null,
@@ -31,35 +33,33 @@
                                                                             null
                                                                         ]
                                                           }
-                                                      ]
-                                   },
-                      "drops":  [
-                                    null
-                                ],
-                      "wiki":  {
-                                   "available":  null,
-                                   "url":  null,
-                                   "thumbnail":  null,
-                                   "imageName":  "TauFornaxResourceUniversalAmniotika.png"
-                               }
+                                                      ],
+                                       "skipBuildTimePrice":  null,
+                                       "consumeOnBuild":  null
+                                   }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "resource"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Resources.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-resources.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika"
+                ],
+    "tags":  [
+                 "resource"
+             ],
+    "category":  "resource",
+    "relationships":  [
+
+                      ],
+    "id":  "resource.universal-amniotika",
+    "release":  {
+
+                },
+    "summary":  "Used both in the gestation of Hunhullus-scale entities and the production of Neolysts, this fluid sustains and empowers developing Sentient lifeforms.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
+    "stats":  {
+                  "tradable":  false,
+                  "type":  "Resource",
+                  "masterable":  false
+              }
 }

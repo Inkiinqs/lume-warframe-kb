@@ -1,90 +1,71 @@
 {
-    "id":  "weapon.vitrica-prime",
-    "name":  "Vitrica Prime",
-    "category":  "weapon",
-    "subCategory":  "melee-melee",
-    "aliases":  [
-                    "/Lotus/Weapons/Tenno/Melee/Swords/PrimeVitrica/PrimeVitrica"
-                ],
-    "summary":  "The fearsome blade of Nihil, now bound about with Orokin gold, shares in Kullervo Prime\u0027s chance at redemption.",
     "description":  "The fearsome blade of Nihil, now bound about with Orokin gold, shares in Kullervo Prime\u0027s chance at redemption.",
-    "stats":  {
-                  "slot":  "melee",
-                  "weaponClass":  "Melee",
-                  "masteryReq":  17,
-                  "trigger":  null,
-                  "fireRate":  0.83333337,
-                  "accuracy":  null,
-                  "noise":  null,
-                  "critChance":  0.23,
-                  "critMultiplier":  3,
-                  "statusChance":  0.43000001,
-                  "multishot":  null,
-                  "magazineSize":  null,
-                  "reloadTime":  null,
-                  "totalDamage":  363,
-                  "disposition":  4,
-                  "polarities":  [
-                                     "madurai",
-                                     "madurai",
-                                     "vazarin"
-                                 ],
-                  "tradable":  false,
-                  "masterable":  true,
-                  "vaulted":  false,
-                  "vaultDate":  null,
-                  "estimatedVaultDate":  "2028-09-09"
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-weapons.json"
+                    }
+                ],
+    "name":  "Vitrica Prime",
+    "subCategory":  "melee-melee",
     "mechanics":  {
-                      "damageTypes":  null,
-                      "damage":  {
-                                     "total":  363,
-                                     "impact":  108.9,
-                                     "puncture":  108.9,
-                                     "slash":  145.2,
-                                     "heat":  0,
-                                     "cold":  0,
-                                     "electricity":  0,
-                                     "toxin":  0,
-                                     "blast":  0,
-                                     "radiation":  0,
-                                     "gas":  0,
-                                     "magnetic":  0,
-                                     "viral":  0,
-                                     "corrosive":  0,
-                                     "void":  0,
-                                     "tau":  0,
-                                     "cinematic":  0,
-                                     "shieldDrain":  0,
-                                     "healthDrain":  0,
-                                     "energyDrain":  0,
-                                     "true":  0
-                                 },
-                      "damagePerShot":  [
-                                            108.9,
-                                            108.9,
-                                            145.2,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0
-                                        ],
+                      "heavySlamAttack":  363,
+                      "crafting":  {
+                                       "buildTime":  43200,
+                                       "buildPrice":  15000,
+                                       "buildQuantity":  1,
+                                       "components":  [
+                                                          {
+                                                              "name":  null,
+                                                              "uniqueName":  "/Lotus/Types/Recipes/Weapons/WeaponParts/VitricaPrimeBlade",
+                                                              "itemCount":  1,
+                                                              "type":  null,
+                                                              "tradable":  null,
+                                                              "drops":  [
+                                                                            null
+                                                                        ]
+                                                          },
+                                                          {
+                                                              "name":  null,
+                                                              "uniqueName":  "/Lotus/Types/Recipes/Weapons/VitricaPrimeBlueprint",
+                                                              "itemCount":  1,
+                                                              "type":  null,
+                                                              "tradable":  null,
+                                                              "drops":  [
+                                                                            null
+                                                                        ]
+                                                          },
+                                                          {
+                                                              "name":  null,
+                                                              "uniqueName":  "/Lotus/Types/Recipes/Weapons/WeaponParts/VitricaPrimeHandle",
+                                                              "itemCount":  1,
+                                                              "type":  null,
+                                                              "tradable":  null,
+                                                              "drops":  [
+                                                                            null
+                                                                        ]
+                                                          },
+                                                          {
+                                                              "name":  null,
+                                                              "uniqueName":  "/Lotus/Types/Items/MiscItems/OrokinCell",
+                                                              "itemCount":  15,
+                                                              "type":  null,
+                                                              "tradable":  null,
+                                                              "drops":  [
+                                                                            null
+                                                                        ]
+                                                          }
+                                                      ],
+                                       "skipBuildTimePrice":  50,
+                                       "consumeOnBuild":  true
+                                   },
+                      "wiki":  {
+                                   "thumbnail":  "https://wiki.warframe.com/images/VitricaPrime.png?d7853",
+                                   "url":  "https://wiki.warframe.com/w/Vitrica_Prime",
+                                   "imageName":  "VitricaPrime.png",
+                                   "available":  true
+                               },
+                      "followThrough":  0.60000002,
                       "attacks":  [
                                       {
                                           "name":  "Normal Attack",
@@ -150,109 +131,128 @@
                                                      }
                                       }
                                   ],
-                      "stancePolarity":  "vazarin",
-                      "blockingAngle":  60,
-                      "comboDuration":  10,
-                      "followThrough":  0.60000002,
-                      "range":  2.9000001,
-                      "slamAttack":  1089,
+                      "damageTypes":  null,
                       "slamRadialDamage":  726,
-                      "slamRadius":  8,
-                      "slideAttack":  726,
-                      "heavyAttackDamage":  2178,
-                      "heavySlamAttack":  363,
-                      "heavySlamRadialDamage":  1089,
+                      "blockingAngle":  60,
                       "heavySlamRadius":  9,
-                      "windUp":  1.1,
-                      "sentinel":  null,
-                      "crafting":  {
-                                       "buildPrice":  15000,
-                                       "buildTime":  43200,
-                                       "skipBuildTimePrice":  50,
-                                       "buildQuantity":  1,
-                                       "consumeOnBuild":  true,
-                                       "components":  [
-                                                          {
-                                                              "name":  null,
-                                                              "uniqueName":  "/Lotus/Types/Recipes/Weapons/WeaponParts/VitricaPrimeBlade",
-                                                              "itemCount":  1,
-                                                              "type":  null,
-                                                              "tradable":  null,
-                                                              "drops":  [
-                                                                            null
-                                                                        ]
-                                                          },
-                                                          {
-                                                              "name":  null,
-                                                              "uniqueName":  "/Lotus/Types/Recipes/Weapons/VitricaPrimeBlueprint",
-                                                              "itemCount":  1,
-                                                              "type":  null,
-                                                              "tradable":  null,
-                                                              "drops":  [
-                                                                            null
-                                                                        ]
-                                                          },
-                                                          {
-                                                              "name":  null,
-                                                              "uniqueName":  "/Lotus/Types/Recipes/Weapons/WeaponParts/VitricaPrimeHandle",
-                                                              "itemCount":  1,
-                                                              "type":  null,
-                                                              "tradable":  null,
-                                                              "drops":  [
-                                                                            null
-                                                                        ]
-                                                          },
-                                                          {
-                                                              "name":  null,
-                                                              "uniqueName":  "/Lotus/Types/Items/MiscItems/OrokinCell",
-                                                              "itemCount":  15,
-                                                              "type":  null,
-                                                              "tradable":  null,
-                                                              "drops":  [
-                                                                            null
-                                                                        ]
-                                                          }
-                                                      ]
-                                   },
+                      "stancePolarity":  "vazarin",
+                      "damage":  {
+                                     "tau":  0,
+                                     "radiation":  0,
+                                     "impact":  108.9,
+                                     "electricity":  0,
+                                     "true":  0,
+                                     "slash":  145.2,
+                                     "magnetic":  0,
+                                     "cold":  0,
+                                     "cinematic":  0,
+                                     "viral":  0,
+                                     "corrosive":  0,
+                                     "healthDrain":  0,
+                                     "puncture":  108.9,
+                                     "shieldDrain":  0,
+                                     "gas":  0,
+                                     "energyDrain":  0,
+                                     "heat":  0,
+                                     "total":  363,
+                                     "toxin":  0,
+                                     "blast":  0,
+                                     "void":  0
+                                 },
+                      "range":  2.9000001,
                       "drops":  [
                                     null
                                 ],
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Vitrica_Prime",
-                                   "thumbnail":  "https://wiki.warframe.com/images/VitricaPrime.png?d7853",
-                                   "imageName":  "VitricaPrime.png"
-                               }
+                      "heavyAttackDamage":  2178,
+                      "sentinel":  null,
+                      "heavySlamRadialDamage":  1089,
+                      "comboDuration":  10,
+                      "slideAttack":  726,
+                      "windUp":  1.1,
+                      "slamRadius":  8,
+                      "slamAttack":  1089,
+                      "damagePerShot":  [
+                                            108.9,
+                                            108.9,
+                                            145.2,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "weapon",
-                 "melee"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD melee static data."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-weapons.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Weapons/Tenno/Melee/Swords/PrimeVitrica/PrimeVitrica"
+                ],
+    "tags":  [
+                 "weapon",
+                 "melee"
+             ],
+    "category":  "weapon",
+    "relationships":  [
+
+                      ],
+    "id":  "weapon.vitrica-prime",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "The fearsome blade of Nihil, now bound about with Orokin gold, shares in Kullervo Prime\u0027s chance at redemption.",
+    "stats":  {
+                  "accuracy":  null,
+                  "noise":  null,
+                  "polarities":  [
+                                     "madurai",
+                                     "madurai",
+                                     "vazarin"
+                                 ],
+                  "tradable":  false,
+                  "vaulted":  false,
+                  "totalDamage":  363,
+                  "disposition":  4,
+                  "magazineSize":  null,
+                  "fireRate":  0.83333337,
+                  "critMultiplier":  3,
+                  "reloadTime":  null,
+                  "masteryReq":  17,
+                  "statusChance":  0.43000001,
+                  "slot":  "melee",
+                  "estimatedVaultDate":  "2028-09-09",
+                  "trigger":  null,
+                  "critChance":  0.23,
+                  "weaponClass":  "Melee",
+                  "masterable":  true,
+                  "multishot":  null,
+                  "vaultDate":  null
+              }
 }

@@ -1,26 +1,23 @@
 {
-    "id":  "mod.kinbound-gunslinger",
-    "name":  "Kinbound Gunslinger",
-    "category":  "mod",
-    "subCategory":  "pistol",
-    "aliases":  [
-                    "/Lotus/Upgrades/Mods/Sets/Alliance/PistolAllianceModB"
-                ],
-    "summary":  "+132% Fire Rate x1.33 Damage to Sentients",
     "description":  "+132% Fire Rate x1.33 Damage to Sentients",
-    "stats":  {
-                  "polarity":  "umbra",
-                  "rarity":  "Legendary",
-                  "baseDrain":  6,
-                  "fusionLimit":  10,
-                  "compatName":  "Pistol",
-                  "tradable":  true,
-                  "transmutable":  false,
-                  "masterable":  false,
-                  "isPrime":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
+                    }
+                ],
+    "name":  "Kinbound Gunslinger",
+    "subCategory":  "pistol",
     "mechanics":  {
+                      "topRankStats":  [
+                                           "+132% Fire Rate",
+                                           "x1.33 Damage to Sentients"
+                                       ],
                       "type":  "Secondary Mod",
+                      "drops":  [
+                                    null
+                                ],
+                      "isAugment":  null,
                       "levelStats":  [
                                          "+12% Fire Rate",
                                          "x1.03 Damage to Sentients",
@@ -45,49 +42,52 @@
                                          "+132% Fire Rate",
                                          "x1.33 Damage to Sentients"
                                      ],
-                      "topRankStats":  [
-                                           "+132% Fire Rate",
-                                           "x1.33 Damage to Sentients"
-                                       ],
-                      "isAugment":  null,
-                      "drops":  [
-                                    null
-                                ],
                       "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Kinbound_Gunslinger",
                                    "thumbnail":  "https://wiki.warframe.com/images/KinboundGunslingerMod.png?d1e59",
-                                   "imageName":  "PistolAllianceModB.jpg"
+                                   "url":  "https://wiki.warframe.com/w/Kinbound_Gunslinger",
+                                   "imageName":  "PistolAllianceModB.jpg",
+                                   "available":  true
                                }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "mod"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Mods.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/Mods/Sets/Alliance/PistolAllianceModB"
+                ],
+    "tags":  [
+                 "mod"
+             ],
+    "category":  "mod",
+    "relationships":  [
+
+                      ],
+    "id":  "mod.kinbound-gunslinger",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "+132% Fire Rate x1.33 Damage to Sentients",
+    "stats":  {
+                  "baseDrain":  6,
+                  "tradable":  true,
+                  "compatName":  "Pistol",
+                  "masterable":  false,
+                  "polarity":  "umbra",
+                  "fusionLimit":  10,
+                  "isPrime":  false,
+                  "rarity":  "Legendary",
+                  "transmutable":  false
+              }
 }

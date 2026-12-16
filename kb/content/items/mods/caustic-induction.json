@@ -1,41 +1,19 @@
 {
-    "id":  "mod.caustic-induction",
-    "name":  "Caustic Induction",
-    "category":  "mod",
-    "subCategory":  "rifle",
-    "aliases":  [
-                    "/Lotus/Upgrades/Mods/Rifle/DualStat/CorrosiveFireRateRifleMod"
-                ],
-    "summary":  "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive +40% Fire Rate",
     "description":  "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive +40% Fire Rate",
-    "stats":  {
-                  "polarity":  "madurai",
-                  "rarity":  "Rare",
-                  "baseDrain":  4,
-                  "fusionLimit":  3,
-                  "compatName":  "Rifle",
-                  "tradable":  true,
-                  "transmutable":  false,
-                  "masterable":  false,
-                  "isPrime":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
+                    }
+                ],
+    "name":  "Caustic Induction",
+    "subCategory":  "rifle",
     "mechanics":  {
-                      "type":  "Primary Mod",
-                      "levelStats":  [
-                                         "+15% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
-                                         "+10% Fire Rate",
-                                         "+30% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
-                                         "+20% Fire Rate",
-                                         "+45% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
-                                         "+30% Fire Rate",
-                                         "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
-                                         "+40% Fire Rate"
-                                     ],
                       "topRankStats":  [
                                            "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
                                            "+40% Fire Rate"
                                        ],
-                      "isAugment":  null,
+                      "type":  "Primary Mod",
                       "drops":  [
                                     {
                                         "location":  "Sump Captor",
@@ -56,41 +34,63 @@
                                         "rarity":  "Uncommon"
                                     }
                                 ],
+                      "isAugment":  null,
+                      "levelStats":  [
+                                         "+15% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
+                                         "+10% Fire Rate",
+                                         "+30% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
+                                         "+20% Fire Rate",
+                                         "+45% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
+                                         "+30% Fire Rate",
+                                         "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
+                                         "+40% Fire Rate"
+                                     ],
                       "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Caustic_Induction",
                                    "thumbnail":  null,
-                                   "imageName":  "CorrosiveFireRateRifleMod.jpg"
+                                   "url":  "https://wiki.warframe.com/w/Caustic_Induction",
+                                   "imageName":  "CorrosiveFireRateRifleMod.jpg",
+                                   "available":  true
                                }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "mod"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Mods.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/Mods/Rifle/DualStat/CorrosiveFireRateRifleMod"
+                ],
+    "tags":  [
+                 "mod"
+             ],
+    "category":  "mod",
+    "relationships":  [
+
+                      ],
+    "id":  "mod.caustic-induction",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive +40% Fire Rate",
+    "stats":  {
+                  "baseDrain":  4,
+                  "tradable":  true,
+                  "compatName":  "Rifle",
+                  "masterable":  false,
+                  "polarity":  "madurai",
+                  "fusionLimit":  3,
+                  "isPrime":  false,
+                  "rarity":  "Rare",
+                  "transmutable":  false
+              }
 }

@@ -1,25 +1,27 @@
 {
-    "id":  "resource.lastbloom-signet",
-    "name":  "Lastbloom Signet",
-    "category":  "resource",
-    "subCategory":  "resource",
-    "aliases":  [
-                    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet"
-                ],
-    "summary":  "An ornamental token issued by the Lastbloom Lounge in commemoration of legendary wins or exceptional performances. Highly prized among the casino elite.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
     "description":  "An ornamental token issued by the Lastbloom Lounge in commemoration of legendary wins or exceptional performances. Highly prized among the casino elite.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
-    "stats":  {
-                  "type":  "Resource",
-                  "tradable":  false,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-resources.json"
+                    }
+                ],
+    "name":  "Lastbloom Signet",
+    "subCategory":  "resource",
     "mechanics":  {
+                      "wiki":  {
+                                   "thumbnail":  null,
+                                   "url":  null,
+                                   "imageName":  "TauFornaxResourceLastbloomSignet.png",
+                                   "available":  null
+                               },
+                      "drops":  [
+                                    null
+                                ],
                       "crafting":  {
-                                       "buildPrice":  null,
                                        "buildTime":  null,
-                                       "skipBuildTimePrice":  null,
+                                       "buildPrice":  null,
                                        "buildQuantity":  null,
-                                       "consumeOnBuild":  null,
                                        "components":  [
                                                           {
                                                               "name":  null,
@@ -31,35 +33,33 @@
                                                                             null
                                                                         ]
                                                           }
-                                                      ]
-                                   },
-                      "drops":  [
-                                    null
-                                ],
-                      "wiki":  {
-                                   "available":  null,
-                                   "url":  null,
-                                   "thumbnail":  null,
-                                   "imageName":  "TauFornaxResourceLastbloomSignet.png"
-                               }
+                                                      ],
+                                       "skipBuildTimePrice":  null,
+                                       "consumeOnBuild":  null
+                                   }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "resource"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Resources.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-resources.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet"
+                ],
+    "tags":  [
+                 "resource"
+             ],
+    "category":  "resource",
+    "relationships":  [
+
+                      ],
+    "id":  "resource.lastbloom-signet",
+    "release":  {
+
+                },
+    "summary":  "An ornamental token issued by the Lastbloom Lounge in commemoration of legendary wins or exceptional performances. Highly prized among the casino elite.\n\nAcquired from Bounties and Missions on Fornax (Tau).",
+    "stats":  {
+                  "tradable":  false,
+                  "type":  "Resource",
+                  "masterable":  false
+              }
 }

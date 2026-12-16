@@ -1,19 +1,40 @@
 {
-    "id":  "relic.axi-n26-intact",
-    "name":  "Axi N26 Intact",
-    "category":  "relic",
-    "subCategory":  "axi",
-    "aliases":  [
-                    "/Lotus/Types/Game/Projections/T4VoidProjectionNyxPrimeABronze"
-                ],
-    "summary":  "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
     "description":  "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
-    "stats":  {
-                  "vaulted":  true,
-                  "tradable":  true,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-relics.json"
+                    }
+                ],
+    "name":  "Axi N26 Intact",
+    "subCategory":  "axi",
     "mechanics":  {
+                      "wiki":  {
+                                   "thumbnail":  null,
+                                   "url":  null,
+                                   "imageName":  "RelicAxiD.png",
+                                   "available":  null
+                               },
+                      "drops":  [
+                                    {
+                                        "location":  "Perita/Coral (Defense), Rotation A",
+                                        "type":  "Axi N26 Relic",
+                                        "chance":  10,
+                                        "rarity":  "Uncommon"
+                                    },
+                                    {
+                                        "location":  "Perita/Coral (Defense), Rotation B",
+                                        "type":  "Axi N26 Relic",
+                                        "chance":  5.66,
+                                        "rarity":  "Rare"
+                                    },
+                                    {
+                                        "location":  "Perita/Coral (Defense), Rotation C",
+                                        "type":  "Axi N26 Relic",
+                                        "chance":  6.67,
+                                        "rarity":  "Rare"
+                                    }
+                                ],
                       "era":  "Axi",
                       "rewards":  [
                                       {
@@ -46,53 +67,32 @@
                                           "rarity":  "Uncommon",
                                           "chance":  25.33
                                       }
-                                  ],
-                      "drops":  [
-                                    {
-                                        "location":  "Perita/Coral (Defense), Rotation A",
-                                        "type":  "Axi N26 Relic",
-                                        "chance":  10,
-                                        "rarity":  "Uncommon"
-                                    },
-                                    {
-                                        "location":  "Perita/Coral (Defense), Rotation B",
-                                        "type":  "Axi N26 Relic",
-                                        "chance":  5.66,
-                                        "rarity":  "Rare"
-                                    },
-                                    {
-                                        "location":  "Perita/Coral (Defense), Rotation C",
-                                        "type":  "Axi N26 Relic",
-                                        "chance":  6.67,
-                                        "rarity":  "Rare"
-                                    }
-                                ],
-                      "wiki":  {
-                                   "available":  null,
-                                   "url":  null,
-                                   "thumbnail":  null,
-                                   "imageName":  "RelicAxiD.png"
-                               }
+                                  ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  null,
-                    "introduced":  null
-                },
-    "tags":  [
-                 "relic",
-                 "axi"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Relics.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-relics.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Types/Game/Projections/T4VoidProjectionNyxPrimeABronze"
+                ],
+    "tags":  [
+                 "relic",
+                 "axi"
+             ],
+    "category":  "relic",
+    "relationships":  [
+
+                      ],
+    "id":  "relic.axi-n26-intact",
+    "release":  {
+                    "releaseDate":  null,
+                    "introduced":  null
+                },
+    "summary":  "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
+    "stats":  {
+                  "tradable":  true,
+                  "vaulted":  true,
+                  "masterable":  false
+              }
 }

@@ -1,20 +1,23 @@
 {
-    "id":  "arcane.secondary-dauntless",
-    "name":  "Secondary Dauntless",
-    "category":  "arcane",
-    "subCategory":  "secondary-arcane",
-    "aliases":  [
-                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ConsumeOGtoIncreaseDamage"
-                ],
-    "summary":  "Consume 18 Overguard per hit to increase weapon\u0027s base damage by 200% of consumed Overguard.",
     "description":  "Consume 18 Overguard per hit to increase weapon\u0027s base damage by 200% of consumed Overguard.",
-    "stats":  {
-                  "rarity":  "Rare",
-                  "tradable":  true,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
+                    }
+                ],
+    "name":  "Secondary Dauntless",
+    "subCategory":  "secondary-arcane",
     "mechanics":  {
-                      "type":  "Secondary Arcane",
+                      "wiki":  {
+                                   "thumbnail":  "https://wiki.warframe.com/images/SecondaryDauntless.png?47956",
+                                   "url":  "https://wiki.warframe.com/w/Secondary_Dauntless",
+                                   "imageName":  "ArcaneTauD.png",
+                                   "available":  true
+                               },
+                      "topRankStats":  [
+                                           "Consume 18 Overguard per hit to increase weapon\u0027s base damage by 200% of consumed Overguard."
+                                       ],
                       "levelStats":  [
                                          "Consume 3 Overguard per hit to increase weapon\u0027s base damage by 200% of consumed Overguard.",
                                          "Consume 6 Overguard per hit to increase weapon\u0027s base damage by 200% of consumed Overguard.",
@@ -23,37 +26,34 @@
                                          "Consume 15 Overguard per hit to increase weapon\u0027s base damage by 200% of consumed Overguard.",
                                          "Consume 18 Overguard per hit to increase weapon\u0027s base damage by 200% of consumed Overguard."
                                      ],
-                      "topRankStats":  [
-                                           "Consume 18 Overguard per hit to increase weapon\u0027s base damage by 200% of consumed Overguard."
-                                       ],
+                      "type":  "Secondary Arcane",
                       "drops":  [
                                     null
-                                ],
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Secondary_Dauntless",
-                                   "thumbnail":  null,
-                                   "imageName":  "ArcaneTauD.png"
-                               }
+                                ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "arcane",
-                 "secondary-arcane"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Arcanes.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ConsumeOGtoIncreaseDamage"
+                ],
+    "tags":  [
+                 "arcane",
+                 "secondary-arcane"
+             ],
+    "category":  "arcane",
+    "relationships":  [
+
+                      ],
+    "id":  "arcane.secondary-dauntless",
+    "release":  {
+
+                },
+    "summary":  "Consume 18 Overguard per hit to increase weapon\u0027s base damage by 200% of consumed Overguard.",
+    "stats":  {
+                  "tradable":  true,
+                  "rarity":  "Rare",
+                  "masterable":  false
+              }
 }

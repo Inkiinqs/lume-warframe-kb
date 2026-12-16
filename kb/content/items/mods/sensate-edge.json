@@ -1,38 +1,18 @@
 {
-    "id":  "mod.sensate-edge",
-    "name":  "Sensate Edge",
-    "category":  "mod",
-    "subCategory":  "archmelee",
-    "aliases":  [
-                    "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingWeaponTauDamageMod"
-                ],
-    "summary":  "+120% \u003cDT_SENTIENT_COLOR\u003eTau Damage",
     "description":  "+120% \u003cDT_SENTIENT_COLOR\u003eTau Damage",
-    "stats":  {
-                  "polarity":  "naramon",
-                  "rarity":  "Uncommon",
-                  "baseDrain":  4,
-                  "fusionLimit":  5,
-                  "compatName":  "Archmelee",
-                  "tradable":  true,
-                  "transmutable":  false,
-                  "masterable":  false,
-                  "isPrime":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
+                    }
+                ],
+    "name":  "Sensate Edge",
+    "subCategory":  "archmelee",
     "mechanics":  {
-                      "type":  "Arch-Melee Mod",
-                      "levelStats":  [
-                                         "+20% \u003cDT_SENTIENT_COLOR\u003eTau Damage",
-                                         "+40% \u003cDT_SENTIENT_COLOR\u003eTau Damage",
-                                         "+60% \u003cDT_SENTIENT_COLOR\u003eTau Damage",
-                                         "+80% \u003cDT_SENTIENT_COLOR\u003eTau Damage",
-                                         "+100% \u003cDT_SENTIENT_COLOR\u003eTau Damage",
-                                         "+120% \u003cDT_SENTIENT_COLOR\u003eTau Damage"
-                                     ],
                       "topRankStats":  [
                                            "+120% \u003cDT_SENTIENT_COLOR\u003eTau Damage"
                                        ],
-                      "isAugment":  null,
+                      "type":  "Arch-Melee Mod",
                       "drops":  [
                                     {
                                         "location":  "Drowner Aerofolis",
@@ -59,41 +39,61 @@
                                         "rarity":  "Rare"
                                     }
                                 ],
+                      "isAugment":  null,
+                      "levelStats":  [
+                                         "+20% \u003cDT_SENTIENT_COLOR\u003eTau Damage",
+                                         "+40% \u003cDT_SENTIENT_COLOR\u003eTau Damage",
+                                         "+60% \u003cDT_SENTIENT_COLOR\u003eTau Damage",
+                                         "+80% \u003cDT_SENTIENT_COLOR\u003eTau Damage",
+                                         "+100% \u003cDT_SENTIENT_COLOR\u003eTau Damage",
+                                         "+120% \u003cDT_SENTIENT_COLOR\u003eTau Damage"
+                                     ],
                       "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Sensate_Edge",
                                    "thumbnail":  "https://wiki.warframe.com/images/SensateEdgeMod.png?d54b8",
-                                   "imageName":  "ArchwingWeaponFireDamageModMelee.jpg"
+                                   "url":  "https://wiki.warframe.com/w/Sensate_Edge",
+                                   "imageName":  "ArchwingWeaponFireDamageModMelee.jpg",
+                                   "available":  true
                                }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "mod"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Mods.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingWeaponTauDamageMod"
+                ],
+    "tags":  [
+                 "mod"
+             ],
+    "category":  "mod",
+    "relationships":  [
+
+                      ],
+    "id":  "mod.sensate-edge",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "+120% \u003cDT_SENTIENT_COLOR\u003eTau Damage",
+    "stats":  {
+                  "baseDrain":  4,
+                  "tradable":  true,
+                  "compatName":  "Archmelee",
+                  "masterable":  false,
+                  "polarity":  "naramon",
+                  "fusionLimit":  5,
+                  "isPrime":  false,
+                  "rarity":  "Uncommon",
+                  "transmutable":  false
+              }
 }

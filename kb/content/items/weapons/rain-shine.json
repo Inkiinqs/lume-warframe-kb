@@ -1,88 +1,61 @@
 {
-    "id":  "weapon.rain-shine",
-    "name":  "Rain \u0026 Shine",
-    "category":  "weapon",
-    "subCategory":  "melee-rifle",
-    "aliases":  [
-                    "/Lotus/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeaponPlayer"
-                ],
-    "summary":  "Deadly as a Fornax downpour, the only shine Brysko\u0027s signature fist weapons know is the bruises they leave behind.",
     "description":  "Deadly as a Fornax downpour, the only shine Brysko\u0027s signature fist weapons know is the bruises they leave behind.",
-    "stats":  {
-                  "slot":  "melee",
-                  "weaponClass":  "Rifle",
-                  "masteryReq":  14,
-                  "trigger":  null,
-                  "fireRate":  1.1166667,
-                  "accuracy":  null,
-                  "noise":  null,
-                  "critChance":  0.27000001,
-                  "critMultiplier":  2.5,
-                  "statusChance":  0.25999999,
-                  "multishot":  null,
-                  "magazineSize":  null,
-                  "reloadTime":  null,
-                  "totalDamage":  225,
-                  "disposition":  4,
-                  "polarities":  [
-                                     null
-                                 ],
-                  "tradable":  false,
-                  "masterable":  true,
-                  "vaulted":  null,
-                  "vaultDate":  null,
-                  "estimatedVaultDate":  null
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-weapons.json"
+                    }
+                ],
+    "name":  "Rain \u0026 Shine",
+    "subCategory":  "melee-rifle",
     "mechanics":  {
-                      "damageTypes":  null,
-                      "damage":  {
-                                     "total":  225,
-                                     "impact":  157.5,
-                                     "puncture":  0,
-                                     "slash":  67.5,
-                                     "heat":  0,
-                                     "cold":  0,
-                                     "electricity":  0,
-                                     "toxin":  0,
-                                     "blast":  0,
-                                     "radiation":  0,
-                                     "gas":  0,
-                                     "magnetic":  0,
-                                     "viral":  0,
-                                     "corrosive":  0,
-                                     "void":  0,
-                                     "tau":  0,
-                                     "cinematic":  0,
-                                     "shieldDrain":  0,
-                                     "healthDrain":  0,
-                                     "energyDrain":  0,
-                                     "true":  0
-                                 },
-                      "damagePerShot":  [
-                                            157.5,
-                                            0,
-                                            67.5,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0,
-                                            0
-                                        ],
+                      "heavySlamAttack":  900,
+                      "crafting":  {
+                                       "buildTime":  43200,
+                                       "buildPrice":  25000,
+                                       "buildQuantity":  1,
+                                       "components":  [
+                                                          {
+                                                              "name":  null,
+                                                              "uniqueName":  "/Lotus/Types/Recipes/Weapons/SentEntBryskoFistBlueprint",
+                                                              "itemCount":  1,
+                                                              "type":  null,
+                                                              "tradable":  null,
+                                                              "drops":  [
+                                                                            null
+                                                                        ]
+                                                          },
+                                                          {
+                                                              "name":  null,
+                                                              "uniqueName":  "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistLeftGauntlet",
+                                                              "itemCount":  1,
+                                                              "type":  null,
+                                                              "tradable":  null,
+                                                              "drops":  [
+                                                                            null
+                                                                        ]
+                                                          },
+                                                          {
+                                                              "name":  null,
+                                                              "uniqueName":  "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistRightGauntlet",
+                                                              "itemCount":  1,
+                                                              "type":  null,
+                                                              "tradable":  null,
+                                                              "drops":  [
+                                                                            null
+                                                                        ]
+                                                          }
+                                                      ],
+                                       "skipBuildTimePrice":  50,
+                                       "consumeOnBuild":  true
+                                   },
+                      "wiki":  {
+                                   "thumbnail":  null,
+                                   "url":  "https://wiki.warframe.com/w/Rain_%26_Shine",
+                                   "imageName":  "SentEntBryskoFistWeapon.png",
+                                   "available":  true
+                               },
+                      "followThrough":  0.89999998,
                       "attacks":  [
                                       {
                                           "name":  "Normal Attack",
@@ -129,99 +102,126 @@
                                                      }
                                       }
                                   ],
-                      "stancePolarity":  null,
-                      "blockingAngle":  50,
-                      "comboDuration":  5,
-                      "followThrough":  0.89999998,
-                      "range":  1.25,
-                      "slamAttack":  675,
+                      "damageTypes":  null,
                       "slamRadialDamage":  450,
-                      "slamRadius":  8,
-                      "slideAttack":  675,
-                      "heavyAttackDamage":  1125,
-                      "heavySlamAttack":  900,
-                      "heavySlamRadialDamage":  675,
+                      "blockingAngle":  50,
                       "heavySlamRadius":  9,
-                      "windUp":  0.60000002,
-                      "sentinel":  null,
-                      "crafting":  {
-                                       "buildPrice":  25000,
-                                       "buildTime":  43200,
-                                       "skipBuildTimePrice":  50,
-                                       "buildQuantity":  1,
-                                       "consumeOnBuild":  true,
-                                       "components":  [
-                                                          {
-                                                              "name":  null,
-                                                              "uniqueName":  "/Lotus/Types/Recipes/Weapons/SentEntBryskoFistBlueprint",
-                                                              "itemCount":  1,
-                                                              "type":  null,
-                                                              "tradable":  null,
-                                                              "drops":  [
-                                                                            null
-                                                                        ]
-                                                          },
-                                                          {
-                                                              "name":  null,
-                                                              "uniqueName":  "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistLeftGauntlet",
-                                                              "itemCount":  1,
-                                                              "type":  null,
-                                                              "tradable":  null,
-                                                              "drops":  [
-                                                                            null
-                                                                        ]
-                                                          },
-                                                          {
-                                                              "name":  null,
-                                                              "uniqueName":  "/Lotus/Types/Recipes/Weapons/WeaponParts/SentEntBryskoFistRightGauntlet",
-                                                              "itemCount":  1,
-                                                              "type":  null,
-                                                              "tradable":  null,
-                                                              "drops":  [
-                                                                            null
-                                                                        ]
-                                                          }
-                                                      ]
-                                   },
+                      "stancePolarity":  "vazarin",
+                      "damage":  {
+                                     "tau":  0,
+                                     "radiation":  0,
+                                     "impact":  157.5,
+                                     "electricity":  0,
+                                     "true":  0,
+                                     "slash":  67.5,
+                                     "magnetic":  0,
+                                     "cold":  0,
+                                     "cinematic":  0,
+                                     "viral":  0,
+                                     "corrosive":  0,
+                                     "healthDrain":  0,
+                                     "puncture":  0,
+                                     "shieldDrain":  0,
+                                     "gas":  0,
+                                     "energyDrain":  0,
+                                     "heat":  0,
+                                     "total":  225,
+                                     "toxin":  0,
+                                     "blast":  0,
+                                     "void":  0
+                                 },
+                      "range":  1.25,
                       "drops":  [
                                     null
                                 ],
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Rain_%26_Shine",
-                                   "thumbnail":  null,
-                                   "imageName":  "SentEntBryskoFistWeapon.png"
-                               }
+                      "heavyAttackDamage":  1125,
+                      "sentinel":  null,
+                      "heavySlamRadialDamage":  675,
+                      "comboDuration":  5,
+                      "slideAttack":  675,
+                      "windUp":  0.60000002,
+                      "slamRadius":  8,
+                      "slamAttack":  675,
+                      "damagePerShot":  [
+                                            157.5,
+                                            0,
+                                            67.5,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0,
+                                            0
+                                        ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "weapon",
-                 "melee"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD melee static data."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-weapons.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeaponPlayer"
+                ],
+    "tags":  [
+                 "weapon",
+                 "melee"
+             ],
+    "category":  "weapon",
+    "relationships":  [
+
+                      ],
+    "id":  "weapon.rain-shine",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "Deadly as a Fornax downpour, the only shine Brysko\u0027s signature fist weapons know is the bruises they leave behind.",
+    "stats":  {
+                  "accuracy":  null,
+                  "noise":  null,
+                  "polarities":  [
+                                     "madurai"
+                                 ],
+                  "tradable":  false,
+                  "vaulted":  null,
+                  "totalDamage":  225,
+                  "disposition":  4,
+                  "magazineSize":  null,
+                  "fireRate":  1.1166667,
+                  "critMultiplier":  2.5,
+                  "reloadTime":  null,
+                  "masteryReq":  14,
+                  "statusChance":  0.25999999,
+                  "slot":  "melee",
+                  "estimatedVaultDate":  null,
+                  "trigger":  null,
+                  "critChance":  0.27000001,
+                  "weaponClass":  "Rifle",
+                  "masterable":  true,
+                  "multishot":  null,
+                  "vaultDate":  null
+              }
 }

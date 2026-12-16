@@ -1,20 +1,23 @@
 {
-    "id":  "arcane.magus-phase",
-    "name":  "Magus Phase",
-    "category":  "arcane",
-    "subCategory":  "operator-arcane",
-    "aliases":  [
-                    "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/VoidSlingDamageImpact"
-                ],
-    "summary":  "On Void Sling: Each enemy passed through deals Damage equal to 6% of max Health per stack of Impact Status on the victim to other enemies within 15m.",
     "description":  "On Void Sling: Each enemy passed through deals Damage equal to 6% of max Health per stack of Impact Status on the victim to other enemies within 15m.",
-    "stats":  {
-                  "rarity":  "Rare",
-                  "tradable":  true,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
+                    }
+                ],
+    "name":  "Magus Phase",
+    "subCategory":  "operator-arcane",
     "mechanics":  {
-                      "type":  "Operator Arcane",
+                      "wiki":  {
+                                   "thumbnail":  "https://wiki.warframe.com/images/MagusPhase.png?f41bb",
+                                   "url":  "https://wiki.warframe.com/w/Magus_Phase",
+                                   "imageName":  "ArcaneTauM.png",
+                                   "available":  true
+                               },
+                      "topRankStats":  [
+                                           "On Void Sling: Each enemy passed through deals Damage equal to 6% of max Health per stack of Impact Status on the victim to other enemies within 15m."
+                                       ],
                       "levelStats":  [
                                          "On Void Sling: Each enemy passed through deals Damage equal to 1% of max Health per stack of Impact Status on the victim to other enemies within 15m.",
                                          "On Void Sling: Each enemy passed through deals Damage equal to 2% of max Health per stack of Impact Status on the victim to other enemies within 15m.",
@@ -23,9 +26,7 @@
                                          "On Void Sling: Each enemy passed through deals Damage equal to 5% of max Health per stack of Impact Status on the victim to other enemies within 15m.",
                                          "On Void Sling: Each enemy passed through deals Damage equal to 6% of max Health per stack of Impact Status on the victim to other enemies within 15m."
                                      ],
-                      "topRankStats":  [
-                                           "On Void Sling: Each enemy passed through deals Damage equal to 6% of max Health per stack of Impact Status on the victim to other enemies within 15m."
-                                       ],
+                      "type":  "Operator Arcane",
                       "drops":  [
                                     {
                                         "location":  "Hokra-Ruuv (Level 0 - 100)",
@@ -57,32 +58,31 @@
                                         "chance":  20,
                                         "rarity":  "Uncommon"
                                     }
-                                ],
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Magus_Phase",
-                                   "thumbnail":  null,
-                                   "imageName":  "ArcaneTauM.png"
-                               }
+                                ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "arcane",
-                 "operator-arcane"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Arcanes.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/VoidSlingDamageImpact"
+                ],
+    "tags":  [
+                 "arcane",
+                 "operator-arcane"
+             ],
+    "category":  "arcane",
+    "relationships":  [
+
+                      ],
+    "id":  "arcane.magus-phase",
+    "release":  {
+
+                },
+    "summary":  "On Void Sling: Each enemy passed through deals Damage equal to 6% of max Health per stack of Impact Status on the victim to other enemies within 15m.",
+    "stats":  {
+                  "tradable":  true,
+                  "rarity":  "Rare",
+                  "masterable":  false
+              }
 }

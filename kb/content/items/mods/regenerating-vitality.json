@@ -1,26 +1,40 @@
 {
-    "id":  "mod.regenerating-vitality",
-    "name":  "Regenerating Vitality",
-    "category":  "mod",
-    "subCategory":  "warframe",
-    "aliases":  [
-                    "/Lotus/Upgrades/Mods/Warframe/AvatarHealthRegenMaxMod"
-                ],
-    "summary":  "+75% Health +25 Health Regen/s",
     "description":  "+75% Health +25 Health Regen/s",
-    "stats":  {
-                  "polarity":  "vazarin",
-                  "rarity":  "Uncommon",
-                  "baseDrain":  2,
-                  "fusionLimit":  10,
-                  "compatName":  "WARFRAME",
-                  "tradable":  true,
-                  "transmutable":  false,
-                  "masterable":  false,
-                  "isPrime":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
+                    }
+                ],
+    "name":  "Regenerating Vitality",
+    "subCategory":  "warframe",
     "mechanics":  {
+                      "topRankStats":  [
+                                           "+75% Health",
+                                           "+25 Health Regen/s"
+                                       ],
                       "type":  "Warframe Mod",
+                      "drops":  [
+                                    {
+                                        "location":  "Drowner Alkonost",
+                                        "type":  "Regenerating Vitality",
+                                        "chance":  0.16,
+                                        "rarity":  "Rare"
+                                    },
+                                    {
+                                        "location":  "Drowner Brachiolyst",
+                                        "type":  "Regenerating Vitality",
+                                        "chance":  0.16,
+                                        "rarity":  "Rare"
+                                    },
+                                    {
+                                        "location":  "Drowner Soldato",
+                                        "type":  "Regenerating Vitality",
+                                        "chance":  0.16,
+                                        "rarity":  "Rare"
+                                    }
+                                ],
+                      "isAugment":  true,
                       "levelStats":  [
                                          "+7% Health",
                                          "+2.3 Health Regen/s",
@@ -45,66 +59,52 @@
                                          "+75% Health",
                                          "+25 Health Regen/s"
                                      ],
-                      "topRankStats":  [
-                                           "+75% Health",
-                                           "+25 Health Regen/s"
-                                       ],
-                      "isAugment":  true,
-                      "drops":  [
-                                    {
-                                        "location":  "Drowner Alkonost",
-                                        "type":  "Regenerating Vitality",
-                                        "chance":  0.16,
-                                        "rarity":  "Rare"
-                                    },
-                                    {
-                                        "location":  "Drowner Brachiolyst",
-                                        "type":  "Regenerating Vitality",
-                                        "chance":  0.16,
-                                        "rarity":  "Rare"
-                                    },
-                                    {
-                                        "location":  "Drowner Soldato",
-                                        "type":  "Regenerating Vitality",
-                                        "chance":  0.16,
-                                        "rarity":  "Rare"
-                                    }
-                                ],
                       "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Regenerating_Vitality",
                                    "thumbnail":  "https://wiki.warframe.com/images/RegeneratingVitalityMod.png?d54b8",
-                                   "imageName":  "AvatarHealthRegenMaxMod.jpg"
+                                   "url":  "https://wiki.warframe.com/w/Regenerating_Vitality",
+                                   "imageName":  "AvatarHealthRegenMaxMod.jpg",
+                                   "available":  true
                                }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "mod"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Mods.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/Mods/Warframe/AvatarHealthRegenMaxMod"
+                ],
+    "tags":  [
+                 "mod"
+             ],
+    "category":  "mod",
+    "relationships":  [
+
+                      ],
+    "id":  "mod.regenerating-vitality",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "+75% Health +25 Health Regen/s",
+    "stats":  {
+                  "baseDrain":  2,
+                  "tradable":  true,
+                  "compatName":  "WARFRAME",
+                  "masterable":  false,
+                  "polarity":  "vazarin",
+                  "fusionLimit":  10,
+                  "isPrime":  false,
+                  "rarity":  "Uncommon",
+                  "transmutable":  false
+              }
 }

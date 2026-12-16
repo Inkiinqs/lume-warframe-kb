@@ -1,41 +1,19 @@
 {
-    "id":  "mod.caustic-severity",
-    "name":  "Caustic Severity",
-    "category":  "mod",
-    "subCategory":  "archmelee",
-    "aliases":  [
-                    "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventCorrosiveMeleeDamageMeleeMod"
-                ],
-    "summary":  "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive +40% Melee Damage",
     "description":  "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive +40% Melee Damage",
-    "stats":  {
-                  "polarity":  "madurai",
-                  "rarity":  "Rare",
-                  "baseDrain":  4,
-                  "fusionLimit":  3,
-                  "compatName":  "Archmelee",
-                  "tradable":  true,
-                  "transmutable":  false,
-                  "masterable":  false,
-                  "isPrime":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
+                    }
+                ],
+    "name":  "Caustic Severity",
+    "subCategory":  "archmelee",
     "mechanics":  {
-                      "type":  "Arch-Melee Mod",
-                      "levelStats":  [
-                                         "+15% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
-                                         "+10% Melee Damage",
-                                         "+30% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
-                                         "+20% Melee Damage",
-                                         "+45% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
-                                         "+30% Melee Damage",
-                                         "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
-                                         "+40% Melee Damage"
-                                     ],
                       "topRankStats":  [
                                            "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
                                            "+40% Melee Damage"
                                        ],
-                      "isAugment":  null,
+                      "type":  "Arch-Melee Mod",
                       "drops":  [
                                     {
                                         "location":  "Sump Captor",
@@ -56,41 +34,63 @@
                                         "rarity":  "Uncommon"
                                     }
                                 ],
+                      "isAugment":  null,
+                      "levelStats":  [
+                                         "+15% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
+                                         "+10% Melee Damage",
+                                         "+30% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
+                                         "+20% Melee Damage",
+                                         "+45% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
+                                         "+30% Melee Damage",
+                                         "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive",
+                                         "+40% Melee Damage"
+                                     ],
                       "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Caustic_Severity",
                                    "thumbnail":  null,
-                                   "imageName":  "ArchwingEventCorrosiveMeleeDamageMeleeMod.jpg"
+                                   "url":  "https://wiki.warframe.com/w/Caustic_Severity",
+                                   "imageName":  "ArchwingEventCorrosiveMeleeDamageMeleeMod.jpg",
+                                   "available":  true
                                }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "mod"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Mods.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventCorrosiveMeleeDamageMeleeMod"
+                ],
+    "tags":  [
+                 "mod"
+             ],
+    "category":  "mod",
+    "relationships":  [
+
+                      ],
+    "id":  "mod.caustic-severity",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "+60% \u003cDT_CORROSIVE_COLOR\u003eCorrosive +40% Melee Damage",
+    "stats":  {
+                  "baseDrain":  4,
+                  "tradable":  true,
+                  "compatName":  "Archmelee",
+                  "masterable":  false,
+                  "polarity":  "madurai",
+                  "fusionLimit":  3,
+                  "isPrime":  false,
+                  "rarity":  "Rare",
+                  "transmutable":  false
+              }
 }

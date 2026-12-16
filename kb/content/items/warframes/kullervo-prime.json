@@ -1,69 +1,24 @@
 {
-    "id":  "warframe.kullervo-prime",
-    "name":  "Kullervo Prime",
-    "category":  "warframe",
-    "subCategory":  "prime",
-    "aliases":  [
-                    "/Lotus/Powersuits/PaxDuviricus/KullervoPrime"
-                ],
-    "summary":  "The golden promise of Kullervo\u0027s origin was cruelly undercut by his treacherous fate. Restore his dignity, and guide him to a new, better destiny.",
     "description":  "The golden promise of Kullervo\u0027s origin was cruelly undercut by his treacherous fate. Restore his dignity, and guide him to a new, better destiny.",
-    "stats":  {
-                  "health":  1005,
-                  "shield":  0,
-                  "armor":  625,
-                  "power":  200,
-                  "stamina":  3,
-                  "masteryReq":  0,
-                  "sprintSpeed":  1.1,
-                  "polarities":  [
-                                     "madurai",
-                                     "madurai"
-                                 ],
-                  "aura":  "naramon",
-                  "tradable":  false,
-                  "masterable":  true,
-                  "vaulted":  false,
-                  "vaultDate":  null,
-                  "estimatedVaultDate":  "2028-09-09"
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-warframes.json"
+                    }
+                ],
+    "name":  "Kullervo Prime",
+    "subCategory":  "prime",
     "mechanics":  {
-                      "passiveDescription":  "Kullervo boasts +|EFFICIENCY|% Heavy Attack Efficiency and +|WINDUP|% Heavy Attack Wind Up Speed on all melee weapons.",
-                      "abilities":  [
-                                        {
-                                            "name":  "Wrathful Advance",
-                                            "description":  "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\n(HOLD) Teleport to any marked location. Teleport near an enemy to strike with a Heavy Attack.",
-                                            "uniqueName":  "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxTeleportAbility",
-                                            "imageName":  "KullervoExecute.png"
-                                        },
-                                        {
-                                            "name":  "Recompense",
-                                            "description":  "Kullervo surrounds himself with daggers. Each dagger that strikes an enemy restores his health, but each dagger that misses an enemy strikes Kullervo, dealing a bit of damage. When Kullervo has max Health, he receives Overguard from struck enemies.",
-                                            "uniqueName":  "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxBladesAbility",
-                                            "imageName":  "KullervoBackstab.png"
-                                        },
-                                        {
-                                            "name":  "Collective Curse",
-                                            "description":  "Kullervo sends forth a curse that binds enemies. When a cursed enemy takes damage from him, every other cursed enemy also suffers a portion of that damage.",
-                                            "uniqueName":  "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxLinkAbility",
-                                            "imageName":  "KullervoSharedFate.png"
-                                        },
-                                        {
-                                            "name":  "Storm Of Ukko",
-                                            "description":  "The Void answers Kullervo\u0027s invocation with a storm of daggers that rain down upon his enemies.",
-                                            "uniqueName":  "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxFieldAbility",
-                                            "imageName":  "KullervoRisingBlades.png"
-                                        }
-                                    ],
-                      "exalted":  [
-                                      null
-                                  ],
+                      "wiki":  {
+                                   "thumbnail":  null,
+                                   "url":  "https://wiki.warframe.com/w/Kullervo%2FPrime",
+                                   "imageName":  "KullervoPrime.png",
+                                   "available":  true
+                               },
                       "crafting":  {
-                                       "buildPrice":  25000,
                                        "buildTime":  259200,
-                                       "skipBuildTimePrice":  50,
+                                       "buildPrice":  25000,
                                        "buildQuantity":  1,
-                                       "consumeOnBuild":  true,
                                        "components":  [
                                                           {
                                                               "name":  null,
@@ -115,44 +70,89 @@
                                                                             null
                                                                         ]
                                                           }
-                                                      ]
+                                                      ],
+                                       "skipBuildTimePrice":  50,
+                                       "consumeOnBuild":  true
                                    },
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Kullervo%2FPrime",
-                                   "thumbnail":  null,
-                                   "imageName":  "KullervoPrime.png"
-                               }
+                      "exalted":  [
+                                      null
+                                  ],
+                      "abilities":  [
+                                        {
+                                            "name":  "Wrathful Advance",
+                                            "description":  "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\n(HOLD) Teleport to any marked location. Teleport near an enemy to strike with a Heavy Attack.",
+                                            "uniqueName":  "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxTeleportAbility",
+                                            "imageName":  "KullervoExecute.png"
+                                        },
+                                        {
+                                            "name":  "Recompense",
+                                            "description":  "Kullervo surrounds himself with daggers. Each dagger that strikes an enemy restores his health, but each dagger that misses an enemy strikes Kullervo, dealing a bit of damage. When Kullervo has max Health, he receives Overguard from struck enemies.",
+                                            "uniqueName":  "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxBladesAbility",
+                                            "imageName":  "KullervoBackstab.png"
+                                        },
+                                        {
+                                            "name":  "Collective Curse",
+                                            "description":  "Kullervo sends forth a curse that binds enemies. When a cursed enemy takes damage from him, every other cursed enemy also suffers a portion of that damage.",
+                                            "uniqueName":  "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxLinkAbility",
+                                            "imageName":  "KullervoSharedFate.png"
+                                        },
+                                        {
+                                            "name":  "Storm Of Ukko",
+                                            "description":  "The Void answers Kullervo\u0027s invocation with a storm of daggers that rain down upon his enemies.",
+                                            "uniqueName":  "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxFieldAbility",
+                                            "imageName":  "KullervoRisingBlades.png"
+                                        }
+                                    ],
+                      "passiveDescription":  "Kullervo boasts +|EFFICIENCY|% Heavy Attack Efficiency and +|WINDUP|% Heavy Attack Wind Up Speed on all melee weapons."
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "warframe",
-                 "prime"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Warframes.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-warframes.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Powersuits/PaxDuviricus/KullervoPrime"
+                ],
+    "tags":  [
+                 "warframe",
+                 "prime"
+             ],
+    "category":  "warframe",
+    "relationships":  [
+
+                      ],
+    "id":  "warframe.kullervo-prime",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "The golden promise of Kullervo\u0027s origin was cruelly undercut by his treacherous fate. Restore his dignity, and guide him to a new, better destiny.",
+    "stats":  {
+                  "shield":  0,
+                  "aura":  "naramon",
+                  "tradable":  false,
+                  "polarities":  [
+                                     "madurai",
+                                     "madurai"
+                                 ],
+                  "sprintSpeed":  1.1,
+                  "health":  1005,
+                  "power":  200,
+                  "vaulted":  false,
+                  "masteryReq":  0,
+                  "estimatedVaultDate":  "2028-09-09",
+                  "stamina":  3,
+                  "masterable":  true,
+                  "vaultDate":  null,
+                  "armor":  625
+              }
 }

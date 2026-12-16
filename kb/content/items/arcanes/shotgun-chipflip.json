@@ -1,20 +1,24 @@
 {
-    "id":  "arcane.shotgun-chipflip",
-    "name":  "Shotgun Chipflip",
-    "category":  "arcane",
-    "subCategory":  "primary-arcane",
-    "aliases":  [
-                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ShotgunCrossBuff"
-                ],
-    "summary":  "Weak Point hits with 3 pellets: +200% Non-Weak Point Status Chance for 4s. Non-Weak Point hits with 3 pellets: +200% Weak Point Damage for 4s",
     "description":  "Weak Point hits with 3 pellets: +200% Non-Weak Point Status Chance for 4s. Non-Weak Point hits with 3 pellets: +200% Weak Point Damage for 4s",
-    "stats":  {
-                  "rarity":  "Rare",
-                  "tradable":  true,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
+                    }
+                ],
+    "name":  "Shotgun Chipflip",
+    "subCategory":  "primary-arcane",
     "mechanics":  {
-                      "type":  "Primary Arcane",
+                      "wiki":  {
+                                   "thumbnail":  "https://wiki.warframe.com/images/ShotgunChipflip.png?9dbec",
+                                   "url":  "https://wiki.warframe.com/w/Shotgun_Chipflip",
+                                   "imageName":  "ArcaneTauJ.png",
+                                   "available":  true
+                               },
+                      "topRankStats":  [
+                                           "Weak Point hits with 3 pellets: +200% Non-Weak Point Status Chance for 4s.",
+                                           "Non-Weak Point hits with 3 pellets: +200% Weak Point Damage for 4s"
+                                       ],
                       "levelStats":  [
                                          "Weak Point hits with 8 pellets: +200% Non-Weak Point Status Chance for 4s.",
                                          "Non-Weak Point hits with 8 pellets: +200% Weak Point Damage for 4s",
@@ -29,38 +33,34 @@
                                          "Weak Point hits with 3 pellets: +200% Non-Weak Point Status Chance for 4s.",
                                          "Non-Weak Point hits with 3 pellets: +200% Weak Point Damage for 4s"
                                      ],
-                      "topRankStats":  [
-                                           "Weak Point hits with 3 pellets: +200% Non-Weak Point Status Chance for 4s.",
-                                           "Non-Weak Point hits with 3 pellets: +200% Weak Point Damage for 4s"
-                                       ],
+                      "type":  "Primary Arcane",
                       "drops":  [
                                     null
-                                ],
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Shotgun_Chipflip",
-                                   "thumbnail":  null,
-                                   "imageName":  "ArcaneTauJ.png"
-                               }
+                                ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "arcane",
-                 "primary-arcane"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Arcanes.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ShotgunCrossBuff"
+                ],
+    "tags":  [
+                 "arcane",
+                 "primary-arcane"
+             ],
+    "category":  "arcane",
+    "relationships":  [
+
+                      ],
+    "id":  "arcane.shotgun-chipflip",
+    "release":  {
+
+                },
+    "summary":  "Weak Point hits with 3 pellets: +200% Non-Weak Point Status Chance for 4s. Non-Weak Point hits with 3 pellets: +200% Weak Point Damage for 4s",
+    "stats":  {
+                  "tradable":  true,
+                  "rarity":  "Rare",
+                  "masterable":  false
+              }
 }

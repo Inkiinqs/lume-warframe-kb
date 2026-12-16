@@ -1,26 +1,28 @@
 {
-    "id":  "mod.crack-shot",
-    "name":  "Crack Shot",
-    "category":  "mod",
-    "subCategory":  "pistol",
-    "aliases":  [
-                    "/Lotus/Upgrades/Mods/Pistol/WeaponPistolWeakpointDamageMod"
-                ],
-    "summary":  "+180% Weak Point Damage +60% \u003cDT_FREEZE_COLOR\u003eCold",
     "description":  "+180% Weak Point Damage +60% \u003cDT_FREEZE_COLOR\u003eCold",
-    "stats":  {
-                  "polarity":  "naramon",
-                  "rarity":  "Rare",
-                  "baseDrain":  6,
-                  "fusionLimit":  5,
-                  "compatName":  "Pistol",
-                  "tradable":  true,
-                  "transmutable":  false,
-                  "masterable":  false,
-                  "isPrime":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
+                    }
+                ],
+    "name":  "Crack Shot",
+    "subCategory":  "pistol",
     "mechanics":  {
+                      "topRankStats":  [
+                                           "+180% Weak Point Damage",
+                                           "+60% \u003cDT_FREEZE_COLOR\u003eCold"
+                                       ],
                       "type":  "Secondary Mod",
+                      "drops":  [
+                                    {
+                                        "location":  "Drowner Raknolyst",
+                                        "type":  "Crack Shot",
+                                        "chance":  0.02,
+                                        "rarity":  "Legendary"
+                                    }
+                                ],
+                      "isAugment":  null,
                       "levelStats":  [
                                          "+30% Weak Point Damage",
                                          "+10% \u003cDT_FREEZE_COLOR\u003eCold",
@@ -35,54 +37,52 @@
                                          "+180% Weak Point Damage",
                                          "+60% \u003cDT_FREEZE_COLOR\u003eCold"
                                      ],
-                      "topRankStats":  [
-                                           "+180% Weak Point Damage",
-                                           "+60% \u003cDT_FREEZE_COLOR\u003eCold"
-                                       ],
-                      "isAugment":  null,
-                      "drops":  [
-                                    {
-                                        "location":  "Drowner Raknolyst",
-                                        "type":  "Crack Shot",
-                                        "chance":  0.02,
-                                        "rarity":  "Legendary"
-                                    }
-                                ],
                       "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Crack_Shot",
                                    "thumbnail":  "https://wiki.warframe.com/images/CrackShotMod.png?cea74",
-                                   "imageName":  "WeaponPistolWeakpointDamageMod.jpg"
+                                   "url":  "https://wiki.warframe.com/w/Crack_Shot",
+                                   "imageName":  "WeaponPistolWeakpointDamageMod.jpg",
+                                   "available":  true
                                }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "mod"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Mods.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/Mods/Pistol/WeaponPistolWeakpointDamageMod"
+                ],
+    "tags":  [
+                 "mod"
+             ],
+    "category":  "mod",
+    "relationships":  [
+
+                      ],
+    "id":  "mod.crack-shot",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "+180% Weak Point Damage +60% \u003cDT_FREEZE_COLOR\u003eCold",
+    "stats":  {
+                  "baseDrain":  6,
+                  "tradable":  true,
+                  "compatName":  "Pistol",
+                  "masterable":  false,
+                  "polarity":  "naramon",
+                  "fusionLimit":  5,
+                  "isPrime":  false,
+                  "rarity":  "Rare",
+                  "transmutable":  false
+              }
 }

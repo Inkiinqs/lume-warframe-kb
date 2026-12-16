@@ -1,20 +1,24 @@
 {
-    "id":  "arcane.arcane-transposition",
-    "name":  "Arcane Transposition",
-    "category":  "arcane",
-    "subCategory":  "warframe-arcane",
-    "aliases":  [
-                    "/Lotus/Upgrades/CosmeticEnhancers/Utility/ConvertHealthIntoEnergy"
-                ],
-    "summary":  "When Health is Above 1000: Convert Health into Energy at a rate of 6/s.\\n+1 Arcane Revive +1 Arcane Revive",
     "description":  "When Health is Above 1000: Convert Health into Energy at a rate of 6/s.\\n+1 Arcane Revive +1 Arcane Revive",
-    "stats":  {
-                  "rarity":  "Rare",
-                  "tradable":  true,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
+                    }
+                ],
+    "name":  "Arcane Transposition",
+    "subCategory":  "warframe-arcane",
     "mechanics":  {
-                      "type":  "Warframe Arcane",
+                      "wiki":  {
+                                   "thumbnail":  "https://wiki.warframe.com/images/ArcaneTransposition.png?66621",
+                                   "url":  "https://wiki.warframe.com/w/Arcane_Transposition",
+                                   "imageName":  "ArcaneTauG.png",
+                                   "available":  true
+                               },
+                      "topRankStats":  [
+                                           "When Health is Above 1000: Convert Health into Energy at a rate of 6/s.\\n+1 Arcane Revive",
+                                           "+1 Arcane Revive"
+                                       ],
                       "levelStats":  [
                                          "When Health is Above 1000: Convert Health into Energy at a rate of 1/s.",
                                          "When Health is Above 1000: Convert Health into Energy at a rate of 2/s.",
@@ -26,38 +30,34 @@
                                          "When Health is Above 1000: Convert Health into Energy at a rate of 6/s.\\n+1 Arcane Revive",
                                          "+1 Arcane Revive"
                                      ],
-                      "topRankStats":  [
-                                           "When Health is Above 1000: Convert Health into Energy at a rate of 6/s.\\n+1 Arcane Revive",
-                                           "+1 Arcane Revive"
-                                       ],
+                      "type":  "Warframe Arcane",
                       "drops":  [
                                     null
-                                ],
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Arcane_Transposition",
-                                   "thumbnail":  null,
-                                   "imageName":  "ArcaneTauG.png"
-                               }
+                                ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "arcane",
-                 "warframe-arcane"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Arcanes.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/CosmeticEnhancers/Utility/ConvertHealthIntoEnergy"
+                ],
+    "tags":  [
+                 "arcane",
+                 "warframe-arcane"
+             ],
+    "category":  "arcane",
+    "relationships":  [
+
+                      ],
+    "id":  "arcane.arcane-transposition",
+    "release":  {
+
+                },
+    "summary":  "When Health is Above 1000: Convert Health into Energy at a rate of 6/s.\\n+1 Arcane Revive +1 Arcane Revive",
+    "stats":  {
+                  "tradable":  true,
+                  "rarity":  "Rare",
+                  "masterable":  false
+              }
 }

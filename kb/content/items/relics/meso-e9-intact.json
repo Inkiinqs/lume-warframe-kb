@@ -1,19 +1,40 @@
 {
-    "id":  "relic.meso-e9-intact",
-    "name":  "Meso E9 Intact",
-    "category":  "relic",
-    "subCategory":  "meso",
-    "aliases":  [
-                    "/Lotus/Types/Game/Projections/T2VoidProjectionEmberPrimeABronze"
-                ],
-    "summary":  "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
     "description":  "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
-    "stats":  {
-                  "vaulted":  true,
-                  "tradable":  true,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-relics.json"
+                    }
+                ],
+    "name":  "Meso E9 Intact",
+    "subCategory":  "meso",
     "mechanics":  {
+                      "wiki":  {
+                                   "thumbnail":  null,
+                                   "url":  null,
+                                   "imageName":  "RelicMesoD.png",
+                                   "available":  null
+                               },
+                      "drops":  [
+                                    {
+                                        "location":  "Perita/Ooid (Survival), Rotation A",
+                                        "type":  "Meso E9 Relic",
+                                        "chance":  10,
+                                        "rarity":  "Uncommon"
+                                    },
+                                    {
+                                        "location":  "Perita/Ooid (Survival), Rotation B",
+                                        "type":  "Meso E9 Relic",
+                                        "chance":  5.66,
+                                        "rarity":  "Rare"
+                                    },
+                                    {
+                                        "location":  "Perita/Ooid (Survival), Rotation C",
+                                        "type":  "Meso E9 Relic",
+                                        "chance":  6.67,
+                                        "rarity":  "Rare"
+                                    }
+                                ],
                       "era":  "Meso",
                       "rewards":  [
                                       {
@@ -46,53 +67,32 @@
                                           "rarity":  "Uncommon",
                                           "chance":  25.33
                                       }
-                                  ],
-                      "drops":  [
-                                    {
-                                        "location":  "Perita/Ooid (Survival), Rotation A",
-                                        "type":  "Meso E9 Relic",
-                                        "chance":  10,
-                                        "rarity":  "Uncommon"
-                                    },
-                                    {
-                                        "location":  "Perita/Ooid (Survival), Rotation B",
-                                        "type":  "Meso E9 Relic",
-                                        "chance":  5.66,
-                                        "rarity":  "Rare"
-                                    },
-                                    {
-                                        "location":  "Perita/Ooid (Survival), Rotation C",
-                                        "type":  "Meso E9 Relic",
-                                        "chance":  6.67,
-                                        "rarity":  "Rare"
-                                    }
-                                ],
-                      "wiki":  {
-                                   "available":  null,
-                                   "url":  null,
-                                   "thumbnail":  null,
-                                   "imageName":  "RelicMesoD.png"
-                               }
+                                  ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  null,
-                    "introduced":  null
-                },
-    "tags":  [
-                 "relic",
-                 "meso"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Relics.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-relics.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Types/Game/Projections/T2VoidProjectionEmberPrimeABronze"
+                ],
+    "tags":  [
+                 "relic",
+                 "meso"
+             ],
+    "category":  "relic",
+    "relationships":  [
+
+                      ],
+    "id":  "relic.meso-e9-intact",
+    "release":  {
+                    "releaseDate":  null,
+                    "introduced":  null
+                },
+    "summary":  "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
+    "stats":  {
+                  "tradable":  true,
+                  "vaulted":  true,
+                  "masterable":  false
+              }
 }

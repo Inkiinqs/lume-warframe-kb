@@ -1,20 +1,24 @@
 {
-    "id":  "arcane.arcane-excision",
-    "name":  "Arcane Excision",
-    "category":  "arcane",
-    "subCategory":  "warframe-arcane",
-    "aliases":  [
-                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealthRegenOnAbilitySlash"
-                ],
-    "summary":  "On Ability \u003cDT_SLASH_COLOR\u003eSlash Damage: Gain +12% Health Regeneration/s for 6s.\\n+1 Arcane Revive +1 Arcane Revive",
     "description":  "On Ability \u003cDT_SLASH_COLOR\u003eSlash Damage: Gain +12% Health Regeneration/s for 6s.\\n+1 Arcane Revive +1 Arcane Revive",
-    "stats":  {
-                  "rarity":  "Rare",
-                  "tradable":  true,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
+                    }
+                ],
+    "name":  "Arcane Excision",
+    "subCategory":  "warframe-arcane",
     "mechanics":  {
-                      "type":  "Warframe Arcane",
+                      "wiki":  {
+                                   "thumbnail":  "https://wiki.warframe.com/images/ArcaneExcision.png?b595b",
+                                   "url":  "https://wiki.warframe.com/w/Arcane_Excision",
+                                   "imageName":  "ArcaneTauE.png",
+                                   "available":  true
+                               },
+                      "topRankStats":  [
+                                           "On Ability \u003cDT_SLASH_COLOR\u003eSlash Damage: Gain +12% Health Regeneration/s for 6s.\\n+1 Arcane Revive",
+                                           "+1 Arcane Revive"
+                                       ],
                       "levelStats":  [
                                          "On Ability \u003cDT_SLASH_COLOR\u003eSlash Damage: Gain +2% Health Regeneration/s for 6s.",
                                          "On Ability \u003cDT_SLASH_COLOR\u003eSlash Damage: Gain +4% Health Regeneration/s for 6s.",
@@ -26,10 +30,7 @@
                                          "On Ability \u003cDT_SLASH_COLOR\u003eSlash Damage: Gain +12% Health Regeneration/s for 6s.\\n+1 Arcane Revive",
                                          "+1 Arcane Revive"
                                      ],
-                      "topRankStats":  [
-                                           "On Ability \u003cDT_SLASH_COLOR\u003eSlash Damage: Gain +12% Health Regeneration/s for 6s.\\n+1 Arcane Revive",
-                                           "+1 Arcane Revive"
-                                       ],
+                      "type":  "Warframe Arcane",
                       "drops":  [
                                     {
                                         "location":  "Perita/Garnet (Assassination)",
@@ -91,32 +92,31 @@
                                         "chance":  7.55,
                                         "rarity":  "Rare"
                                     }
-                                ],
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Arcane_Excision",
-                                   "thumbnail":  "https://wiki.warframe.com/images/ArcaneExcision.png?b595b",
-                                   "imageName":  "ArcaneTauE.png"
-                               }
+                                ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "arcane",
-                 "warframe-arcane"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Arcanes.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealthRegenOnAbilitySlash"
+                ],
+    "tags":  [
+                 "arcane",
+                 "warframe-arcane"
+             ],
+    "category":  "arcane",
+    "relationships":  [
+
+                      ],
+    "id":  "arcane.arcane-excision",
+    "release":  {
+
+                },
+    "summary":  "On Ability \u003cDT_SLASH_COLOR\u003eSlash Damage: Gain +12% Health Regeneration/s for 6s.\\n+1 Arcane Revive +1 Arcane Revive",
+    "stats":  {
+                  "tradable":  true,
+                  "rarity":  "Rare",
+                  "masterable":  false
+              }
 }

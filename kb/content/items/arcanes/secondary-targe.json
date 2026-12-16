@@ -1,20 +1,23 @@
 {
-    "id":  "arcane.secondary-targe",
-    "name":  "Secondary Targe",
-    "category":  "arcane",
-    "subCategory":  "secondary-arcane",
-    "aliases":  [
-                    "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ShieldBreakWeakpointKills"
-                ],
-    "summary":  "On Shield Break:\\nFor 3s, Weak Point kills restore +48% of max Shields.",
     "description":  "On Shield Break:\\nFor 3s, Weak Point kills restore +48% of max Shields.",
-    "stats":  {
-                  "rarity":  "Rare",
-                  "tradable":  true,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
+                    }
+                ],
+    "name":  "Secondary Targe",
+    "subCategory":  "secondary-arcane",
     "mechanics":  {
-                      "type":  "Secondary Arcane",
+                      "wiki":  {
+                                   "thumbnail":  "https://wiki.warframe.com/images/SecondaryTarge.png?5bf19",
+                                   "url":  "https://wiki.warframe.com/w/Secondary_Targe",
+                                   "imageName":  "ArcaneTauB.png",
+                                   "available":  true
+                               },
+                      "topRankStats":  [
+                                           "On Shield Break:\\nFor 3s, Weak Point kills restore +48% of max Shields."
+                                       ],
                       "levelStats":  [
                                          "On Shield Break:\\nFor 3s, Weak Point kills restore +8% of max Shields.",
                                          "On Shield Break:\\nFor 3s, Weak Point kills restore +16% of max Shields.",
@@ -23,9 +26,7 @@
                                          "On Shield Break:\\nFor 3s, Weak Point kills restore +40% of max Shields.",
                                          "On Shield Break:\\nFor 3s, Weak Point kills restore +48% of max Shields."
                                      ],
-                      "topRankStats":  [
-                                           "On Shield Break:\\nFor 3s, Weak Point kills restore +48% of max Shields."
-                                       ],
+                      "type":  "Secondary Arcane",
                       "drops":  [
                                     {
                                         "location":  "Hokra-Ruuv (Level 0 - 100)",
@@ -57,32 +58,31 @@
                                         "chance":  20,
                                         "rarity":  "Uncommon"
                                     }
-                                ],
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Secondary_Targe",
-                                   "thumbnail":  null,
-                                   "imageName":  "ArcaneTauB.png"
-                               }
+                                ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "arcane",
-                 "secondary-arcane"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Arcanes.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ShieldBreakWeakpointKills"
+                ],
+    "tags":  [
+                 "arcane",
+                 "secondary-arcane"
+             ],
+    "category":  "arcane",
+    "relationships":  [
+
+                      ],
+    "id":  "arcane.secondary-targe",
+    "release":  {
+
+                },
+    "summary":  "On Shield Break:\\nFor 3s, Weak Point kills restore +48% of max Shields.",
+    "stats":  {
+                  "tradable":  true,
+                  "rarity":  "Rare",
+                  "masterable":  false
+              }
 }

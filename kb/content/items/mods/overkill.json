@@ -1,45 +1,19 @@
 {
-    "id":  "mod.overkill",
-    "name":  "Overkill",
-    "category":  "mod",
-    "subCategory":  "shotgun",
-    "aliases":  [
-                    "/Lotus/Upgrades/Mods/Shotgun/WeaponShotgunWeakpointDamageMod"
-                ],
-    "summary":  "+180% Weak Point Damage +60% \u003cDT_POISON_COLOR\u003eToxin",
     "description":  "+180% Weak Point Damage +60% \u003cDT_POISON_COLOR\u003eToxin",
-    "stats":  {
-                  "polarity":  "naramon",
-                  "rarity":  "Rare",
-                  "baseDrain":  6,
-                  "fusionLimit":  5,
-                  "compatName":  "Shotgun",
-                  "tradable":  true,
-                  "transmutable":  false,
-                  "masterable":  false,
-                  "isPrime":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
+                    }
+                ],
+    "name":  "Overkill",
+    "subCategory":  "shotgun",
     "mechanics":  {
-                      "type":  "Shotgun Mod",
-                      "levelStats":  [
-                                         "+30% Weak Point Damage",
-                                         "+10% \u003cDT_POISON_COLOR\u003eToxin",
-                                         "+60% Weak Point Damage",
-                                         "+20% \u003cDT_POISON_COLOR\u003eToxin",
-                                         "+90% Weak Point Damage",
-                                         "+30% \u003cDT_POISON_COLOR\u003eToxin",
-                                         "+120% Weak Point Damage",
-                                         "+40% \u003cDT_POISON_COLOR\u003eToxin",
-                                         "+150% Weak Point Damage",
-                                         "+50% \u003cDT_POISON_COLOR\u003eToxin",
-                                         "+180% Weak Point Damage",
-                                         "+60% \u003cDT_POISON_COLOR\u003eToxin"
-                                     ],
                       "topRankStats":  [
                                            "+180% Weak Point Damage",
                                            "+60% \u003cDT_POISON_COLOR\u003eToxin"
                                        ],
-                      "isAugment":  null,
+                      "type":  "Shotgun Mod",
                       "drops":  [
                                     {
                                         "location":  "Drowner Aerofolis",
@@ -66,41 +40,67 @@
                                         "rarity":  "Legendary"
                                     }
                                 ],
+                      "isAugment":  null,
+                      "levelStats":  [
+                                         "+30% Weak Point Damage",
+                                         "+10% \u003cDT_POISON_COLOR\u003eToxin",
+                                         "+60% Weak Point Damage",
+                                         "+20% \u003cDT_POISON_COLOR\u003eToxin",
+                                         "+90% Weak Point Damage",
+                                         "+30% \u003cDT_POISON_COLOR\u003eToxin",
+                                         "+120% Weak Point Damage",
+                                         "+40% \u003cDT_POISON_COLOR\u003eToxin",
+                                         "+150% Weak Point Damage",
+                                         "+50% \u003cDT_POISON_COLOR\u003eToxin",
+                                         "+180% Weak Point Damage",
+                                         "+60% \u003cDT_POISON_COLOR\u003eToxin"
+                                     ],
                       "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Overkill",
                                    "thumbnail":  "https://wiki.warframe.com/images/OverkillMod.png?d54b8",
-                                   "imageName":  "WeaponShotgunWeakpointDamageMod.jpg"
+                                   "url":  "https://wiki.warframe.com/w/Overkill",
+                                   "imageName":  "WeaponShotgunWeakpointDamageMod.jpg",
+                                   "available":  true
                                }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "mod"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Mods.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/Mods/Shotgun/WeaponShotgunWeakpointDamageMod"
+                ],
+    "tags":  [
+                 "mod"
+             ],
+    "category":  "mod",
+    "relationships":  [
+
+                      ],
+    "id":  "mod.overkill",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "+180% Weak Point Damage +60% \u003cDT_POISON_COLOR\u003eToxin",
+    "stats":  {
+                  "baseDrain":  6,
+                  "tradable":  true,
+                  "compatName":  "Shotgun",
+                  "masterable":  false,
+                  "polarity":  "naramon",
+                  "fusionLimit":  5,
+                  "isPrime":  false,
+                  "rarity":  "Rare",
+                  "transmutable":  false
+              }
 }

@@ -1,38 +1,18 @@
 {
-    "id":  "mod.elemental-focus",
-    "name":  "Elemental Focus",
-    "category":  "mod",
-    "subCategory":  "aura",
-    "aliases":  [
-                    "/Lotus/Upgrades/Mods/Aura/PlayerStatusChanceAuraMod"
-                ],
-    "summary":  "Squad Receives +12% Status Chance",
     "description":  "Squad Receives +12% Status Chance",
-    "stats":  {
-                  "polarity":  "madurai",
-                  "rarity":  "Uncommon",
-                  "baseDrain":  -2,
-                  "fusionLimit":  5,
-                  "compatName":  "AURA",
-                  "tradable":  true,
-                  "transmutable":  false,
-                  "masterable":  false,
-                  "isPrime":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
+                    }
+                ],
+    "name":  "Elemental Focus",
+    "subCategory":  "aura",
     "mechanics":  {
-                      "type":  "Warframe Mod",
-                      "levelStats":  [
-                                         "Squad Receives +2% Status Chance",
-                                         "Squad Receives +4% Status Chance",
-                                         "Squad Receives +6% Status Chance",
-                                         "Squad Receives +8% Status Chance",
-                                         "Squad Receives +10% Status Chance",
-                                         "Squad Receives +12% Status Chance"
-                                     ],
                       "topRankStats":  [
                                            "Squad Receives +12% Status Chance"
                                        ],
-                      "isAugment":  true,
+                      "type":  "Warframe Mod",
                       "drops":  [
                                     {
                                         "location":  "Drowner Alkonost",
@@ -53,41 +33,61 @@
                                         "rarity":  "Rare"
                                     }
                                 ],
+                      "isAugment":  true,
+                      "levelStats":  [
+                                         "Squad Receives +2% Status Chance",
+                                         "Squad Receives +4% Status Chance",
+                                         "Squad Receives +6% Status Chance",
+                                         "Squad Receives +8% Status Chance",
+                                         "Squad Receives +10% Status Chance",
+                                         "Squad Receives +12% Status Chance"
+                                     ],
                       "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Elemental_Focus",
                                    "thumbnail":  "https://wiki.warframe.com/images/ElementalFocusMod.png?d54b8",
-                                   "imageName":  "PlayerStatusChanceAuraMod.jpg"
+                                   "url":  "https://wiki.warframe.com/w/Elemental_Focus",
+                                   "imageName":  "PlayerStatusChanceAuraMod.jpg",
+                                   "available":  true
                                }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "mod"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Mods.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/Mods/Aura/PlayerStatusChanceAuraMod"
+                ],
+    "tags":  [
+                 "mod"
+             ],
+    "category":  "mod",
+    "relationships":  [
+
+                      ],
+    "id":  "mod.elemental-focus",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "Squad Receives +12% Status Chance",
+    "stats":  {
+                  "baseDrain":  -2,
+                  "tradable":  true,
+                  "compatName":  "AURA",
+                  "masterable":  false,
+                  "polarity":  "madurai",
+                  "fusionLimit":  5,
+                  "isPrime":  false,
+                  "rarity":  "Uncommon",
+                  "transmutable":  false
+              }
 }

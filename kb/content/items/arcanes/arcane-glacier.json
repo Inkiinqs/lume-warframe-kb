@@ -1,20 +1,24 @@
 {
-    "id":  "arcane.arcane-glacier",
-    "name":  "Arcane Glacier",
-    "category":  "arcane",
-    "subCategory":  "warframe-arcane",
-    "aliases":  [
-                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnColdVulnerabilityAndDamage"
-                ],
-    "summary":  "On Ability \u003cDT_FREEZE_COLOR\u003eCold Status:\\n+60% Ability Damage on targets affected by \u003cDT_FREEZE_COLOR\u003eCold Status. for 7s\\n+1 Arcane Revive +1 Arcane Revive",
     "description":  "On Ability \u003cDT_FREEZE_COLOR\u003eCold Status:\\n+60% Ability Damage on targets affected by \u003cDT_FREEZE_COLOR\u003eCold Status. for 7s\\n+1 Arcane Revive +1 Arcane Revive",
-    "stats":  {
-                  "rarity":  "Rare",
-                  "tradable":  true,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
+                    }
+                ],
+    "name":  "Arcane Glacier",
+    "subCategory":  "warframe-arcane",
     "mechanics":  {
-                      "type":  "Warframe Arcane",
+                      "wiki":  {
+                                   "thumbnail":  "https://wiki.warframe.com/images/ArcaneGlacier.png?2abb0",
+                                   "url":  "https://wiki.warframe.com/w/Arcane_Glacier",
+                                   "imageName":  "ArcaneTauC.png",
+                                   "available":  true
+                               },
+                      "topRankStats":  [
+                                           "On Ability \u003cDT_FREEZE_COLOR\u003eCold Status:\\n+60% Ability Damage on targets affected by \u003cDT_FREEZE_COLOR\u003eCold Status. for 7s\\n+1 Arcane Revive",
+                                           "+1 Arcane Revive"
+                                       ],
                       "levelStats":  [
                                          "On Ability \u003cDT_FREEZE_COLOR\u003eCold Status:\\n+10% Ability Damage on targets affected by \u003cDT_FREEZE_COLOR\u003eCold Status. for 7s",
                                          "On Ability \u003cDT_FREEZE_COLOR\u003eCold Status:\\n+20% Ability Damage on targets affected by \u003cDT_FREEZE_COLOR\u003eCold Status. for 7s",
@@ -26,10 +30,7 @@
                                          "On Ability \u003cDT_FREEZE_COLOR\u003eCold Status:\\n+60% Ability Damage on targets affected by \u003cDT_FREEZE_COLOR\u003eCold Status. for 7s\\n+1 Arcane Revive",
                                          "+1 Arcane Revive"
                                      ],
-                      "topRankStats":  [
-                                           "On Ability \u003cDT_FREEZE_COLOR\u003eCold Status:\\n+60% Ability Damage on targets affected by \u003cDT_FREEZE_COLOR\u003eCold Status. for 7s\\n+1 Arcane Revive",
-                                           "+1 Arcane Revive"
-                                       ],
+                      "type":  "Warframe Arcane",
                       "drops":  [
                                     {
                                         "location":  "Perita/Garnet (Assassination)",
@@ -91,32 +92,31 @@
                                         "chance":  7.55,
                                         "rarity":  "Rare"
                                     }
-                                ],
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Arcane_Glacier",
-                                   "thumbnail":  null,
-                                   "imageName":  "ArcaneTauC.png"
-                               }
+                                ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "arcane",
-                 "warframe-arcane"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Arcanes.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnColdVulnerabilityAndDamage"
+                ],
+    "tags":  [
+                 "arcane",
+                 "warframe-arcane"
+             ],
+    "category":  "arcane",
+    "relationships":  [
+
+                      ],
+    "id":  "arcane.arcane-glacier",
+    "release":  {
+
+                },
+    "summary":  "On Ability \u003cDT_FREEZE_COLOR\u003eCold Status:\\n+60% Ability Damage on targets affected by \u003cDT_FREEZE_COLOR\u003eCold Status. for 7s\\n+1 Arcane Revive +1 Arcane Revive",
+    "stats":  {
+                  "tradable":  true,
+                  "rarity":  "Rare",
+                  "masterable":  false
+              }
 }

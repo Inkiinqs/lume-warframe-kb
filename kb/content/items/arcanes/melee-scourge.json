@@ -1,20 +1,23 @@
 {
-    "id":  "arcane.melee-scourge",
-    "name":  "Melee Scourge",
-    "category":  "arcane",
-    "subCategory":  "melee-arcane",
-    "aliases":  [
-                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/RandomProcsOnCombo"
-                ],
-    "summary":  "On Melee Hit: 15% chance to apply 7 random Status Effects as long as Combo Count is less than 5x",
     "description":  "On Melee Hit: 15% chance to apply 7 random Status Effects as long as Combo Count is less than 5x",
-    "stats":  {
-                  "rarity":  "Rare",
-                  "tradable":  true,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
+                    }
+                ],
+    "name":  "Melee Scourge",
+    "subCategory":  "melee-arcane",
     "mechanics":  {
-                      "type":  "Melee Arcane",
+                      "wiki":  {
+                                   "thumbnail":  "https://wiki.warframe.com/images/MeleeScourge.png?b7d2c",
+                                   "url":  "https://wiki.warframe.com/w/Melee_Scourge",
+                                   "imageName":  "ArcaneTauF.png",
+                                   "available":  true
+                               },
+                      "topRankStats":  [
+                                           "On Melee Hit: 15% chance to apply 7 random Status Effects as long as Combo Count is less than 5x"
+                                       ],
                       "levelStats":  [
                                          "On Melee Hit: 15% chance to apply 2 random Status Effects as long as Combo Count is less than 5x",
                                          "On Melee Hit: 15% chance to apply 3 random Status Effects as long as Combo Count is less than 5x",
@@ -23,37 +26,34 @@
                                          "On Melee Hit: 15% chance to apply 6 random Status Effects as long as Combo Count is less than 5x",
                                          "On Melee Hit: 15% chance to apply 7 random Status Effects as long as Combo Count is less than 5x"
                                      ],
-                      "topRankStats":  [
-                                           "On Melee Hit: 15% chance to apply 7 random Status Effects as long as Combo Count is less than 5x"
-                                       ],
+                      "type":  "Melee Arcane",
                       "drops":  [
                                     null
-                                ],
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Melee_Scourge",
-                                   "thumbnail":  null,
-                                   "imageName":  "ArcaneTauF.png"
-                               }
+                                ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "arcane",
-                 "melee-arcane"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Arcanes.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/RandomProcsOnCombo"
+                ],
+    "tags":  [
+                 "arcane",
+                 "melee-arcane"
+             ],
+    "category":  "arcane",
+    "relationships":  [
+
+                      ],
+    "id":  "arcane.melee-scourge",
+    "release":  {
+
+                },
+    "summary":  "On Melee Hit: 15% chance to apply 7 random Status Effects as long as Combo Count is less than 5x",
+    "stats":  {
+                  "tradable":  true,
+                  "rarity":  "Rare",
+                  "masterable":  false
+              }
 }

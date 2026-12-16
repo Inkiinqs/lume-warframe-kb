@@ -1,45 +1,19 @@
 {
-    "id":  "mod.focus-fire",
-    "name":  "Focus Fire",
-    "category":  "mod",
-    "subCategory":  "rifle",
-    "aliases":  [
-                    "/Lotus/Upgrades/Mods/Rifle/WeaponRifleWeakpointDamageMod"
-                ],
-    "summary":  "+180% Weak Point Damage +60% \u003cDT_ELECTRICITY_COLOR\u003eElectricity",
     "description":  "+180% Weak Point Damage +60% \u003cDT_ELECTRICITY_COLOR\u003eElectricity",
-    "stats":  {
-                  "polarity":  "naramon",
-                  "rarity":  "Rare",
-                  "baseDrain":  6,
-                  "fusionLimit":  5,
-                  "compatName":  "Rifle",
-                  "tradable":  true,
-                  "transmutable":  false,
-                  "masterable":  false,
-                  "isPrime":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
+                    }
+                ],
+    "name":  "Focus Fire",
+    "subCategory":  "rifle",
     "mechanics":  {
-                      "type":  "Primary Mod",
-                      "levelStats":  [
-                                         "+30% Weak Point Damage",
-                                         "+10% \u003cDT_ELECTRICITY_COLOR\u003eElectricity",
-                                         "+60% Weak Point Damage",
-                                         "+20% \u003cDT_ELECTRICITY_COLOR\u003eElectricity",
-                                         "+90% Weak Point Damage",
-                                         "+30% \u003cDT_ELECTRICITY_COLOR\u003eElectricity",
-                                         "+120% Weak Point Damage",
-                                         "+40% \u003cDT_ELECTRICITY_COLOR\u003eElectricity",
-                                         "+150% Weak Point Damage",
-                                         "+50% \u003cDT_ELECTRICITY_COLOR\u003eElectricity",
-                                         "+180% Weak Point Damage",
-                                         "+60% \u003cDT_ELECTRICITY_COLOR\u003eElectricity"
-                                     ],
                       "topRankStats":  [
                                            "+180% Weak Point Damage",
                                            "+60% \u003cDT_ELECTRICITY_COLOR\u003eElectricity"
                                        ],
-                      "isAugment":  null,
+                      "type":  "Primary Mod",
                       "drops":  [
                                     {
                                         "location":  "Alliance Clotholyst",
@@ -54,41 +28,67 @@
                                         "rarity":  "Legendary"
                                     }
                                 ],
+                      "isAugment":  null,
+                      "levelStats":  [
+                                         "+30% Weak Point Damage",
+                                         "+10% \u003cDT_ELECTRICITY_COLOR\u003eElectricity",
+                                         "+60% Weak Point Damage",
+                                         "+20% \u003cDT_ELECTRICITY_COLOR\u003eElectricity",
+                                         "+90% Weak Point Damage",
+                                         "+30% \u003cDT_ELECTRICITY_COLOR\u003eElectricity",
+                                         "+120% Weak Point Damage",
+                                         "+40% \u003cDT_ELECTRICITY_COLOR\u003eElectricity",
+                                         "+150% Weak Point Damage",
+                                         "+50% \u003cDT_ELECTRICITY_COLOR\u003eElectricity",
+                                         "+180% Weak Point Damage",
+                                         "+60% \u003cDT_ELECTRICITY_COLOR\u003eElectricity"
+                                     ],
                       "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Focus_Fire",
                                    "thumbnail":  "https://wiki.warframe.com/images/FocusFireMod.png?cea74",
-                                   "imageName":  "WeaponRifleWeakpointDamageMod.jpg"
+                                   "url":  "https://wiki.warframe.com/w/Focus_Fire",
+                                   "imageName":  "WeaponRifleWeakpointDamageMod.jpg",
+                                   "available":  true
                                }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "mod"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Mods.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/Mods/Rifle/WeaponRifleWeakpointDamageMod"
+                ],
+    "tags":  [
+                 "mod"
+             ],
+    "category":  "mod",
+    "relationships":  [
+
+                      ],
+    "id":  "mod.focus-fire",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "+180% Weak Point Damage +60% \u003cDT_ELECTRICITY_COLOR\u003eElectricity",
+    "stats":  {
+                  "baseDrain":  6,
+                  "tradable":  true,
+                  "compatName":  "Rifle",
+                  "masterable":  false,
+                  "polarity":  "naramon",
+                  "fusionLimit":  5,
+                  "isPrime":  false,
+                  "rarity":  "Rare",
+                  "transmutable":  false
+              }
 }

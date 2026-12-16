@@ -1,36 +1,18 @@
 {
-    "id":  "mod.point-attraction",
-    "name":  "Point Attraction",
-    "category":  "mod",
-    "subCategory":  "shotgun",
-    "aliases":  [
-                    "/Lotus/Upgrades/Mods/Shotgun/WeaponWeakpointVoidStatusShotgunMod"
-                ],
-    "summary":  "Weak Point hits apply Void Status effect with a duration of 2 sec.",
     "description":  "Weak Point hits apply Void Status effect with a duration of 2 sec.",
-    "stats":  {
-                  "polarity":  "naramon",
-                  "rarity":  "Rare",
-                  "baseDrain":  6,
-                  "fusionLimit":  3,
-                  "compatName":  "Shotgun",
-                  "tradable":  true,
-                  "transmutable":  false,
-                  "masterable":  false,
-                  "isPrime":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
+                    }
+                ],
+    "name":  "Point Attraction",
+    "subCategory":  "shotgun",
     "mechanics":  {
-                      "type":  "Shotgun Mod",
-                      "levelStats":  [
-                                         "Weak Point hits apply Void Status effect with a duration of 0.5 sec.",
-                                         "Weak Point hits apply Void Status effect with a duration of 1 sec.",
-                                         "Weak Point hits apply Void Status effect with a duration of 1.5 sec.",
-                                         "Weak Point hits apply Void Status effect with a duration of 2 sec."
-                                     ],
                       "topRankStats":  [
                                            "Weak Point hits apply Void Status effect with a duration of 2 sec."
                                        ],
-                      "isAugment":  null,
+                      "type":  "Shotgun Mod",
                       "drops":  [
                                     {
                                         "location":  "Drowner Aerofolis",
@@ -57,41 +39,59 @@
                                         "rarity":  "Legendary"
                                     }
                                 ],
+                      "isAugment":  null,
+                      "levelStats":  [
+                                         "Weak Point hits apply Void Status effect with a duration of 0.5 sec.",
+                                         "Weak Point hits apply Void Status effect with a duration of 1 sec.",
+                                         "Weak Point hits apply Void Status effect with a duration of 1.5 sec.",
+                                         "Weak Point hits apply Void Status effect with a duration of 2 sec."
+                                     ],
                       "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Point_Attraction",
                                    "thumbnail":  "https://wiki.warframe.com/images/PointAttractionMod.png?d54b8",
-                                   "imageName":  "WeaponWeakpointVoidStatusShotgunMod.jpg"
+                                   "url":  "https://wiki.warframe.com/w/Point_Attraction",
+                                   "imageName":  "WeaponWeakpointVoidStatusShotgunMod.jpg",
+                                   "available":  true
                                }
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-                    "releaseDate":  "2026-12-09",
-                    "introduced":  {
-                                       "name":  "Update 45",
-                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
-                                       "aliases":  [
-                                                       "45",
-                                                       "45.0",
-                                                       "Warframe: Tau"
-                                                   ],
-                                       "parent":  "45",
-                                       "date":  "2026-12-09"
-                                   }
-                },
-    "tags":  [
-                 "mod"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Mods.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-mods.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/Mods/Shotgun/WeaponWeakpointVoidStatusShotgunMod"
+                ],
+    "tags":  [
+                 "mod"
+             ],
+    "category":  "mod",
+    "relationships":  [
+
+                      ],
+    "id":  "mod.point-attraction",
+    "release":  {
+                    "releaseDate":  "2026-12-09",
+                    "introduced":  {
+                                       "date":  "2026-12-09",
+                                       "parent":  "45",
+                                       "url":  "https://wiki.warframe.com/w/Update_45%3A_Warframe%3A_Tau",
+                                       "name":  "Update 45",
+                                       "aliases":  [
+                                                       "45",
+                                                       "45.0",
+                                                       "Warframe: Tau"
+                                                   ]
+                                   }
+                },
+    "summary":  "Weak Point hits apply Void Status effect with a duration of 2 sec.",
+    "stats":  {
+                  "baseDrain":  6,
+                  "tradable":  true,
+                  "compatName":  "Shotgun",
+                  "masterable":  false,
+                  "polarity":  "naramon",
+                  "fusionLimit":  3,
+                  "isPrime":  false,
+                  "rarity":  "Rare",
+                  "transmutable":  false
+              }
 }

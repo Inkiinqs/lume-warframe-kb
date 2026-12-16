@@ -1,20 +1,25 @@
 {
-    "id":  "arcane.arcane-thermodynamic",
-    "name":  "Arcane Thermodynamic",
-    "category":  "arcane",
-    "subCategory":  "warframe-arcane",
-    "aliases":  [
-                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PickupOrbDmgBuff"
-                ],
-    "summary":  "On Energy Pickup:\\n+24% \u003cDT_FREEZE_COLOR\u003eWeapon Cold Damage. Stacks up to 10x. for 20s On Health Pickup:\\n+24% \u003cDT_FIRE_COLOR\u003eWeapon Heat Damage. Stacks up to 10x. for 20s +1 Arcane Revive",
     "description":  "On Energy Pickup:\\n+24% \u003cDT_FREEZE_COLOR\u003eWeapon Cold Damage. Stacks up to 10x. for 20s On Health Pickup:\\n+24% \u003cDT_FIRE_COLOR\u003eWeapon Heat Damage. Stacks up to 10x. for 20s +1 Arcane Revive",
-    "stats":  {
-                  "rarity":  "Rare",
-                  "tradable":  true,
-                  "masterable":  false
-              },
+    "sources":  [
+                    {
+                        "type":  "static-import",
+                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
+                    }
+                ],
+    "name":  "Arcane Thermodynamic",
+    "subCategory":  "warframe-arcane",
     "mechanics":  {
-                      "type":  "Warframe Arcane",
+                      "wiki":  {
+                                   "thumbnail":  "https://wiki.warframe.com/images/ArcaneThermodynamic.png?d8cc6",
+                                   "url":  "https://wiki.warframe.com/w/Arcane_Thermodynamic",
+                                   "imageName":  "ArcaneTauI.png",
+                                   "available":  true
+                               },
+                      "topRankStats":  [
+                                           "On Energy Pickup:\\n+24% \u003cDT_FREEZE_COLOR\u003eWeapon Cold Damage. Stacks up to 10x. for 20s",
+                                           "On Health Pickup:\\n+24% \u003cDT_FIRE_COLOR\u003eWeapon Heat Damage. Stacks up to 10x. for 20s",
+                                           "+1 Arcane Revive"
+                                       ],
                       "levelStats":  [
                                          "On Energy Pickup:\\n+4% \u003cDT_FREEZE_COLOR\u003eWeapon Cold Damage. Stacks up to 10x. for 20s",
                                          "On Health Pickup:\\n+4% \u003cDT_FIRE_COLOR\u003eWeapon Heat Damage. Stacks up to 10x. for 20s",
@@ -32,11 +37,7 @@
                                          "On Health Pickup:\\n+24% \u003cDT_FIRE_COLOR\u003eWeapon Heat Damage. Stacks up to 10x. for 20s",
                                          "+1 Arcane Revive"
                                      ],
-                      "topRankStats":  [
-                                           "On Energy Pickup:\\n+24% \u003cDT_FREEZE_COLOR\u003eWeapon Cold Damage. Stacks up to 10x. for 20s",
-                                           "On Health Pickup:\\n+24% \u003cDT_FIRE_COLOR\u003eWeapon Heat Damage. Stacks up to 10x. for 20s",
-                                           "+1 Arcane Revive"
-                                       ],
+                      "type":  "Warframe Arcane",
                       "drops":  [
                                     {
                                         "location":  "Hokra-Ruuv (Level 0 - 100)",
@@ -68,32 +69,31 @@
                                         "chance":  20,
                                         "rarity":  "Uncommon"
                                     }
-                                ],
-                      "wiki":  {
-                                   "available":  true,
-                                   "url":  "https://wiki.warframe.com/w/Arcane_Thermodynamic",
-                                   "thumbnail":  null,
-                                   "imageName":  "ArcaneTauI.png"
-                               }
+                                ]
                   },
-    "relationships":  [
-
-                      ],
-    "release":  {
-
-                },
-    "tags":  [
-                 "arcane",
-                 "warframe-arcane"
-             ],
     "notes":  [
                   "Normalized from static import source.",
                   "Converted from WFCD Arcanes.json."
               ],
-    "sources":  [
-                    {
-                        "type":  "static-import",
-                        "value":  "imports/static/source-snapshots/wfcd/wfcd-arcanes.json"
-                    }
-                ]
+    "aliases":  [
+                    "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PickupOrbDmgBuff"
+                ],
+    "tags":  [
+                 "arcane",
+                 "warframe-arcane"
+             ],
+    "category":  "arcane",
+    "relationships":  [
+
+                      ],
+    "id":  "arcane.arcane-thermodynamic",
+    "release":  {
+
+                },
+    "summary":  "On Energy Pickup:\\n+24% \u003cDT_FREEZE_COLOR\u003eWeapon Cold Damage. Stacks up to 10x. for 20s On Health Pickup:\\n+24% \u003cDT_FIRE_COLOR\u003eWeapon Heat Damage. Stacks up to 10x. for 20s +1 Arcane Revive",
+    "stats":  {
+                  "tradable":  true,
+                  "rarity":  "Rare",
+                  "masterable":  false
+              }
 }
