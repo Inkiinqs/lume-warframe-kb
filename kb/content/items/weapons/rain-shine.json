@@ -1,5 +1,5 @@
 {
-    "description":  "Deadly as a Fornax downpour, the only shine Brysko\u0027s signature fist weapons know is the bruises they leave behind.",
+    "id":  "weapon.rain-shine",
     "sources":  [
                     {
                         "type":  "static-import",
@@ -8,6 +8,10 @@
                 ],
     "name":  "Rain \u0026 Shine",
     "subCategory":  "melee-rifle",
+    "notes":  [
+                  "Normalized from static import source.",
+                  "Converted from WFCD melee static data."
+              ],
     "mechanics":  {
                       "heavySlamAttack":  900,
                       "crafting":  {
@@ -55,7 +59,6 @@
                                    "imageName":  "SentEntBryskoFistWeapon.png",
                                    "available":  true
                                },
-                      "followThrough":  0.89999998,
                       "attacks":  [
                                       {
                                           "name":  "Normal Attack",
@@ -105,12 +108,13 @@
                       "damageTypes":  null,
                       "slamRadialDamage":  450,
                       "blockingAngle":  50,
-                      "heavySlamRadius":  9,
-                      "stancePolarity":  "vazarin",
+                      "sentinel":  null,
                       "damage":  {
                                      "tau":  0,
-                                     "radiation":  0,
                                      "impact":  157.5,
+                                     "heat":  0,
+                                     "gas":  0,
+                                     "corrosive":  0,
                                      "electricity":  0,
                                      "true":  0,
                                      "slash":  67.5,
@@ -118,30 +122,16 @@
                                      "cold":  0,
                                      "cinematic":  0,
                                      "viral":  0,
-                                     "corrosive":  0,
-                                     "healthDrain":  0,
+                                     "toxin":  0,
                                      "puncture":  0,
                                      "shieldDrain":  0,
-                                     "gas":  0,
                                      "energyDrain":  0,
-                                     "heat":  0,
+                                     "radiation":  0,
                                      "total":  225,
-                                     "toxin":  0,
+                                     "healthDrain":  0,
                                      "blast":  0,
                                      "void":  0
                                  },
-                      "range":  1.25,
-                      "drops":  [
-                                    null
-                                ],
-                      "heavyAttackDamage":  1125,
-                      "sentinel":  null,
-                      "heavySlamRadialDamage":  675,
-                      "comboDuration":  5,
-                      "slideAttack":  675,
-                      "windUp":  0.60000002,
-                      "slamRadius":  8,
-                      "slamAttack":  675,
                       "damagePerShot":  [
                                             157.5,
                                             0,
@@ -166,12 +156,22 @@
                                             0,
                                             0,
                                             0
-                                        ]
+                                        ],
+                      "range":  1.25,
+                      "drops":  [
+                                    null
+                                ],
+                      "heavyAttackDamage":  1125,
+                      "followThrough":  0.89999998,
+                      "comboDuration":  5,
+                      "heavySlamRadialDamage":  675,
+                      "stancePolarity":  "vazarin",
+                      "slideAttack":  675,
+                      "windUp":  0.60000002,
+                      "slamRadius":  8,
+                      "slamAttack":  675,
+                      "heavySlamRadius":  9
                   },
-    "notes":  [
-                  "Normalized from static import source.",
-                  "Converted from WFCD melee static data."
-              ],
     "aliases":  [
                     "/Lotus/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeaponPlayer"
                 ],
@@ -183,7 +183,7 @@
     "relationships":  [
 
                       ],
-    "id":  "weapon.rain-shine",
+    "description":  "Deadly as a Fornax downpour, the only shine Brysko\u0027s signature fist weapons know is the bruises they leave behind.",
     "release":  {
                     "releaseDate":  "2026-12-09",
                     "introduced":  {
@@ -205,23 +205,23 @@
                   "polarities":  [
                                      "madurai"
                                  ],
+                  "masterable":  true,
                   "tradable":  false,
-                  "vaulted":  null,
-                  "totalDamage":  225,
+                  "trigger":  null,
                   "disposition":  4,
-                  "magazineSize":  null,
                   "fireRate":  1.1166667,
                   "critMultiplier":  2.5,
-                  "reloadTime":  null,
+                  "totalDamage":  225,
+                  "vaulted":  null,
                   "masteryReq":  14,
-                  "statusChance":  0.25999999,
-                  "slot":  "melee",
+                  "reloadTime":  null,
                   "estimatedVaultDate":  null,
-                  "trigger":  null,
+                  "slot":  "melee",
                   "critChance":  0.27000001,
+                  "magazineSize":  null,
                   "weaponClass":  "Rifle",
-                  "masterable":  true,
-                  "multishot":  null,
-                  "vaultDate":  null
+                  "vaultDate":  null,
+                  "statusChance":  0.25999999,
+                  "multishot":  null
               }
 }

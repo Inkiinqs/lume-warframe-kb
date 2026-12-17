@@ -1,5 +1,5 @@
 {
-    "description":  "The fearsome blade of Nihil, now bound about with Orokin gold, shares in Kullervo Prime\u0027s chance at redemption.",
+    "id":  "weapon.vitrica-prime",
     "sources":  [
                     {
                         "type":  "static-import",
@@ -8,6 +8,10 @@
                 ],
     "name":  "Vitrica Prime",
     "subCategory":  "melee-melee",
+    "notes":  [
+                  "Normalized from static import source.",
+                  "Converted from WFCD melee static data."
+              ],
     "mechanics":  {
                       "heavySlamAttack":  363,
                       "crafting":  {
@@ -65,7 +69,6 @@
                                    "imageName":  "VitricaPrime.png",
                                    "available":  true
                                },
-                      "followThrough":  0.60000002,
                       "attacks":  [
                                       {
                                           "name":  "Normal Attack",
@@ -134,12 +137,13 @@
                       "damageTypes":  null,
                       "slamRadialDamage":  726,
                       "blockingAngle":  60,
-                      "heavySlamRadius":  9,
-                      "stancePolarity":  "vazarin",
+                      "sentinel":  null,
                       "damage":  {
                                      "tau":  0,
-                                     "radiation":  0,
                                      "impact":  108.9,
+                                     "heat":  0,
+                                     "gas":  0,
+                                     "corrosive":  0,
                                      "electricity":  0,
                                      "true":  0,
                                      "slash":  145.2,
@@ -147,30 +151,16 @@
                                      "cold":  0,
                                      "cinematic":  0,
                                      "viral":  0,
-                                     "corrosive":  0,
-                                     "healthDrain":  0,
+                                     "toxin":  0,
                                      "puncture":  108.9,
                                      "shieldDrain":  0,
-                                     "gas":  0,
                                      "energyDrain":  0,
-                                     "heat":  0,
+                                     "radiation":  0,
                                      "total":  363,
-                                     "toxin":  0,
+                                     "healthDrain":  0,
                                      "blast":  0,
                                      "void":  0
                                  },
-                      "range":  2.9000001,
-                      "drops":  [
-                                    null
-                                ],
-                      "heavyAttackDamage":  2178,
-                      "sentinel":  null,
-                      "heavySlamRadialDamage":  1089,
-                      "comboDuration":  10,
-                      "slideAttack":  726,
-                      "windUp":  1.1,
-                      "slamRadius":  8,
-                      "slamAttack":  1089,
                       "damagePerShot":  [
                                             108.9,
                                             108.9,
@@ -195,12 +185,22 @@
                                             0,
                                             0,
                                             0
-                                        ]
+                                        ],
+                      "range":  2.9000001,
+                      "drops":  [
+                                    null
+                                ],
+                      "heavyAttackDamage":  2178,
+                      "followThrough":  0.60000002,
+                      "comboDuration":  10,
+                      "heavySlamRadialDamage":  1089,
+                      "stancePolarity":  "vazarin",
+                      "slideAttack":  726,
+                      "windUp":  1.1,
+                      "slamRadius":  8,
+                      "slamAttack":  1089,
+                      "heavySlamRadius":  9
                   },
-    "notes":  [
-                  "Normalized from static import source.",
-                  "Converted from WFCD melee static data."
-              ],
     "aliases":  [
                     "/Lotus/Weapons/Tenno/Melee/Swords/PrimeVitrica/PrimeVitrica"
                 ],
@@ -212,7 +212,7 @@
     "relationships":  [
 
                       ],
-    "id":  "weapon.vitrica-prime",
+    "description":  "The fearsome blade of Nihil, now bound about with Orokin gold, shares in Kullervo Prime\u0027s chance at redemption.",
     "release":  {
                     "releaseDate":  "2026-12-09",
                     "introduced":  {
@@ -236,23 +236,23 @@
                                      "madurai",
                                      "vazarin"
                                  ],
+                  "masterable":  true,
                   "tradable":  false,
-                  "vaulted":  false,
-                  "totalDamage":  363,
+                  "trigger":  null,
                   "disposition":  4,
-                  "magazineSize":  null,
                   "fireRate":  0.83333337,
                   "critMultiplier":  3,
-                  "reloadTime":  null,
+                  "totalDamage":  363,
+                  "vaulted":  false,
                   "masteryReq":  17,
-                  "statusChance":  0.43000001,
-                  "slot":  "melee",
+                  "reloadTime":  null,
                   "estimatedVaultDate":  "2028-09-09",
-                  "trigger":  null,
+                  "slot":  "melee",
                   "critChance":  0.23,
+                  "magazineSize":  null,
                   "weaponClass":  "Melee",
-                  "masterable":  true,
-                  "multishot":  null,
-                  "vaultDate":  null
+                  "vaultDate":  null,
+                  "statusChance":  0.43000001,
+                  "multishot":  null
               }
 }

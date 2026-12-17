@@ -1,5 +1,5 @@
 {
-    "description":  "Sweep foes away with these titanic tonfas, a lethal balance of Entrati ingenuity and Sentient morphology. Slide attacks launch an orb that knocks enemies to the ground and inflicts heavy \u003cDT_SENTIENT_COLOR\u003eTau Status Effect on contact, while its beams sweep the area and ensure none remain untouched.",
+    "id":  "weapon.dabormu",
     "sources":  [
                     {
                         "type":  "static-import",
@@ -8,6 +8,10 @@
                 ],
     "name":  "Dabormu",
     "subCategory":  "melee-rifle",
+    "notes":  [
+                  "Normalized from static import source.",
+                  "Converted from WFCD melee static data."
+              ],
     "mechanics":  {
                       "heavySlamAttack":  860,
                       "crafting":  {
@@ -55,7 +59,6 @@
                                    "imageName":  "SentEntTonfaWeapon.png",
                                    "available":  true
                                },
-                      "followThrough":  0.60000002,
                       "attacks":  [
                                       {
                                           "name":  "Normal Attack",
@@ -105,12 +108,13 @@
                       "damageTypes":  null,
                       "slamRadialDamage":  430,
                       "blockingAngle":  60,
-                      "heavySlamRadius":  9,
-                      "stancePolarity":  null,
+                      "sentinel":  null,
                       "damage":  {
                                      "tau":  0,
-                                     "radiation":  0,
                                      "impact":  0,
+                                     "heat":  0,
+                                     "gas":  0,
+                                     "corrosive":  0,
                                      "electricity":  0,
                                      "true":  0,
                                      "slash":  161.25,
@@ -118,30 +122,16 @@
                                      "cold":  0,
                                      "cinematic":  0,
                                      "viral":  0,
-                                     "corrosive":  0,
-                                     "healthDrain":  0,
+                                     "toxin":  0,
                                      "puncture":  53.75,
                                      "shieldDrain":  0,
-                                     "gas":  0,
                                      "energyDrain":  0,
-                                     "heat":  0,
+                                     "radiation":  0,
                                      "total":  215,
-                                     "toxin":  0,
+                                     "healthDrain":  0,
                                      "blast":  0,
                                      "void":  0
                                  },
-                      "range":  3,
-                      "drops":  [
-                                    null
-                                ],
-                      "heavyAttackDamage":  860,
-                      "sentinel":  null,
-                      "heavySlamRadialDamage":  645,
-                      "comboDuration":  5,
-                      "slideAttack":  430,
-                      "windUp":  0.69999999,
-                      "slamRadius":  8,
-                      "slamAttack":  430,
                       "damagePerShot":  [
                                             0,
                                             53.75,
@@ -166,12 +156,22 @@
                                             0,
                                             0,
                                             0
-                                        ]
+                                        ],
+                      "range":  3,
+                      "drops":  [
+                                    null
+                                ],
+                      "heavyAttackDamage":  860,
+                      "followThrough":  0.60000002,
+                      "comboDuration":  5,
+                      "heavySlamRadialDamage":  645,
+                      "stancePolarity":  null,
+                      "slideAttack":  430,
+                      "windUp":  0.69999999,
+                      "slamRadius":  8,
+                      "slamAttack":  430,
+                      "heavySlamRadius":  9
                   },
-    "notes":  [
-                  "Normalized from static import source.",
-                  "Converted from WFCD melee static data."
-              ],
     "aliases":  [
                     "/Lotus/Weapons/Sentients/SentEntTonfa/SentEntTonfaWeapon"
                 ],
@@ -183,7 +183,7 @@
     "relationships":  [
 
                       ],
-    "id":  "weapon.dabormu",
+    "description":  "Sweep foes away with these titanic tonfas, a lethal balance of Entrati ingenuity and Sentient morphology. Slide attacks launch an orb that knocks enemies to the ground and inflicts heavy \u003cDT_SENTIENT_COLOR\u003eTau Status Effect on contact, while its beams sweep the area and ensure none remain untouched.",
     "release":  {
                     "releaseDate":  "2026-12-09",
                     "introduced":  {
@@ -205,23 +205,23 @@
                   "polarities":  [
                                      null
                                  ],
+                  "masterable":  true,
                   "tradable":  false,
-                  "vaulted":  null,
-                  "totalDamage":  215,
+                  "trigger":  null,
                   "disposition":  4,
-                  "magazineSize":  null,
                   "fireRate":  1.1666667,
                   "critMultiplier":  2.7,
-                  "reloadTime":  null,
+                  "totalDamage":  215,
+                  "vaulted":  null,
                   "masteryReq":  14,
-                  "statusChance":  0.24000001,
-                  "slot":  "melee",
+                  "reloadTime":  null,
                   "estimatedVaultDate":  null,
-                  "trigger":  null,
+                  "slot":  "melee",
                   "critChance":  0.18000001,
+                  "magazineSize":  null,
                   "weaponClass":  "Rifle",
-                  "masterable":  true,
-                  "multishot":  null,
-                  "vaultDate":  null
+                  "vaultDate":  null,
+                  "statusChance":  0.24000001,
+                  "multishot":  null
               }
 }
