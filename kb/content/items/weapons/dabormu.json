@@ -1,5 +1,5 @@
 {
-    "id":  "weapon.dabormu",
+    "description":  "Sweep foes away with these titanic tonfas, a lethal balance of Entrati ingenuity and Sentient morphology. Slide attacks launch an orb that knocks enemies to the ground and inflicts heavy \u003cDT_SENTIENT_COLOR\u003eTau Status Effect on contact, while its beams sweep the area and ensure none remain untouched.",
     "sources":  [
                     {
                         "type":  "static-import",
@@ -13,7 +13,9 @@
                   "Converted from WFCD melee static data."
               ],
     "mechanics":  {
-                      "heavySlamAttack":  860,
+                      "drops":  [
+                                    null
+                                ],
                       "crafting":  {
                                        "buildTime":  43200,
                                        "buildPrice":  25000,
@@ -107,12 +109,13 @@
                                   ],
                       "damageTypes":  null,
                       "slamRadialDamage":  430,
+                      "slamRadius":  8,
                       "blockingAngle":  60,
-                      "sentinel":  null,
+                      "heavySlamRadius":  9,
+                      "stancePolarity":  null,
                       "damage":  {
                                      "tau":  0,
                                      "impact":  0,
-                                     "heat":  0,
                                      "gas":  0,
                                      "corrosive":  0,
                                      "electricity":  0,
@@ -122,16 +125,26 @@
                                      "cold":  0,
                                      "cinematic":  0,
                                      "viral":  0,
-                                     "toxin":  0,
+                                     "radiation":  0,
+                                     "healthDrain":  0,
                                      "puncture":  53.75,
                                      "shieldDrain":  0,
                                      "energyDrain":  0,
-                                     "radiation":  0,
+                                     "heat":  0,
                                      "total":  215,
-                                     "healthDrain":  0,
+                                     "toxin":  0,
                                      "blast":  0,
                                      "void":  0
                                  },
+                      "range":  3,
+                      "heavyAttackDamage":  860,
+                      "sentinel":  null,
+                      "heavySlamRadialDamage":  645,
+                      "comboDuration":  5,
+                      "slideAttack":  430,
+                      "windUp":  0.69999999,
+                      "followThrough":  0.60000002,
+                      "slamAttack":  430,
                       "damagePerShot":  [
                                             0,
                                             53.75,
@@ -157,20 +170,7 @@
                                             0,
                                             0
                                         ],
-                      "range":  3,
-                      "drops":  [
-                                    null
-                                ],
-                      "heavyAttackDamage":  860,
-                      "followThrough":  0.60000002,
-                      "comboDuration":  5,
-                      "heavySlamRadialDamage":  645,
-                      "stancePolarity":  null,
-                      "slideAttack":  430,
-                      "windUp":  0.69999999,
-                      "slamRadius":  8,
-                      "slamAttack":  430,
-                      "heavySlamRadius":  9
+                      "heavySlamAttack":  860
                   },
     "aliases":  [
                     "/Lotus/Weapons/Sentients/SentEntTonfa/SentEntTonfaWeapon"
@@ -183,7 +183,7 @@
     "relationships":  [
 
                       ],
-    "description":  "Sweep foes away with these titanic tonfas, a lethal balance of Entrati ingenuity and Sentient morphology. Slide attacks launch an orb that knocks enemies to the ground and inflicts heavy \u003cDT_SENTIENT_COLOR\u003eTau Status Effect on contact, while its beams sweep the area and ensure none remain untouched.",
+    "id":  "weapon.dabormu",
     "release":  {
                     "releaseDate":  "2026-12-09",
                     "introduced":  {
@@ -205,10 +205,9 @@
                   "polarities":  [
                                      null
                                  ],
-                  "masterable":  true,
                   "tradable":  false,
-                  "trigger":  null,
                   "disposition":  4,
+                  "magazineSize":  null,
                   "fireRate":  1.1666667,
                   "critMultiplier":  2.7,
                   "totalDamage":  215,
@@ -216,12 +215,13 @@
                   "masteryReq":  14,
                   "reloadTime":  null,
                   "estimatedVaultDate":  null,
-                  "slot":  "melee",
+                  "trigger":  null,
                   "critChance":  0.18000001,
-                  "magazineSize":  null,
+                  "slot":  "melee",
+                  "masterable":  true,
                   "weaponClass":  "Rifle",
-                  "vaultDate":  null,
                   "statusChance":  0.24000001,
+                  "vaultDate":  null,
                   "multishot":  null
               }
 }

@@ -1,5 +1,5 @@
 {
-    "id":  "weapon.vondar",
+    "description":  "Fall upon your enemies like the Black Rain with this shotgun the Kadilla have dubbed Vondar. Charge Alt Fire on hit, launching a relentless barrage of homing missiles that focus down a target.",
     "sources":  [
                     {
                         "type":  "static-import",
@@ -13,7 +13,9 @@
                   "Converted from WFCD primary static data."
               ],
     "mechanics":  {
-                      "heavySlamAttack":  null,
+                      "drops":  [
+                                    null
+                                ],
                       "crafting":  {
                                        "buildTime":  86400,
                                        "buildPrice":  25000,
@@ -102,12 +104,13 @@
                                   ],
                       "damageTypes":  null,
                       "slamRadialDamage":  null,
+                      "slamRadius":  null,
                       "blockingAngle":  null,
-                      "sentinel":  null,
+                      "heavySlamRadius":  null,
+                      "stancePolarity":  null,
                       "damage":  {
                                      "tau":  0,
                                      "impact":  102.4,
-                                     "heat":  0,
                                      "gas":  0,
                                      "corrosive":  0,
                                      "electricity":  0,
@@ -117,16 +120,26 @@
                                      "cold":  0,
                                      "cinematic":  0,
                                      "viral":  0,
-                                     "toxin":  0,
+                                     "radiation":  0,
+                                     "healthDrain":  0,
                                      "puncture":  25.599998,
                                      "shieldDrain":  0,
                                      "energyDrain":  0,
-                                     "radiation":  0,
+                                     "heat":  0,
                                      "total":  128,
-                                     "healthDrain":  0,
+                                     "toxin":  0,
                                      "blast":  0,
                                      "void":  0
                                  },
+                      "range":  null,
+                      "heavyAttackDamage":  null,
+                      "sentinel":  null,
+                      "heavySlamRadialDamage":  null,
+                      "comboDuration":  null,
+                      "slideAttack":  null,
+                      "windUp":  null,
+                      "followThrough":  null,
+                      "slamAttack":  null,
                       "damagePerShot":  [
                                             102.4,
                                             25.599998,
@@ -152,20 +165,7 @@
                                             0,
                                             0
                                         ],
-                      "range":  null,
-                      "drops":  [
-                                    null
-                                ],
-                      "heavyAttackDamage":  null,
-                      "followThrough":  null,
-                      "comboDuration":  null,
-                      "heavySlamRadialDamage":  null,
-                      "stancePolarity":  null,
-                      "slideAttack":  null,
-                      "windUp":  null,
-                      "slamRadius":  null,
-                      "slamAttack":  null,
-                      "heavySlamRadius":  null
+                      "heavySlamAttack":  null
                   },
     "aliases":  [
                     "/Lotus/Weapons/Sentients/SentBryskoShotgun/SentBryskoShotgunPlayer"
@@ -178,7 +178,7 @@
     "relationships":  [
 
                       ],
-    "description":  "Fall upon your enemies like the Black Rain with this shotgun the Kadilla have dubbed Vondar. Charge Alt Fire on hit, launching a relentless barrage of homing missiles that focus down a target.",
+    "id":  "weapon.vondar",
     "release":  {
                     "releaseDate":  "2026-12-09",
                     "introduced":  {
@@ -200,10 +200,9 @@
                   "polarities":  [
                                      null
                                  ],
-                  "masterable":  true,
                   "tradable":  false,
-                  "trigger":  "Semi",
                   "disposition":  4,
+                  "magazineSize":  12,
                   "fireRate":  1.3333334,
                   "critMultiplier":  2.3,
                   "totalDamage":  128,
@@ -211,12 +210,13 @@
                   "masteryReq":  14,
                   "reloadTime":  2.5,
                   "estimatedVaultDate":  null,
-                  "slot":  "primary",
+                  "trigger":  "Semi",
                   "critChance":  0.27000001,
-                  "magazineSize":  12,
+                  "slot":  "primary",
+                  "masterable":  true,
                   "weaponClass":  "Shotgun",
-                  "vaultDate":  null,
                   "statusChance":  0.11000001,
+                  "vaultDate":  null,
                   "multishot":  6
               }
 }

@@ -1,5 +1,5 @@
 {
-    "id":  "weapon.rauta-prime",
+    "description":  "The iron of Kullervo Prime\u0027s signature shotgun is transmuted to gleaming gold, boasting massively increased status chance and magazine size.",
     "sources":  [
                     {
                         "type":  "static-import",
@@ -13,7 +13,9 @@
                   "Converted from WFCD primary static data."
               ],
     "mechanics":  {
-                      "heavySlamAttack":  null,
+                      "drops":  [
+                                    null
+                                ],
                       "crafting":  {
                                        "buildTime":  43200,
                                        "buildPrice":  15000,
@@ -101,12 +103,13 @@
                                   ],
                       "damageTypes":  null,
                       "slamRadialDamage":  null,
+                      "slamRadius":  null,
                       "blockingAngle":  null,
-                      "sentinel":  null,
+                      "heavySlamRadius":  null,
+                      "stancePolarity":  null,
                       "damage":  {
                                      "tau":  0,
                                      "impact":  26,
-                                     "heat":  0,
                                      "gas":  0,
                                      "corrosive":  0,
                                      "electricity":  0,
@@ -116,16 +119,26 @@
                                      "cold":  0,
                                      "cinematic":  0,
                                      "viral":  0,
-                                     "toxin":  0,
+                                     "radiation":  0,
+                                     "healthDrain":  0,
                                      "puncture":  26,
                                      "shieldDrain":  0,
                                      "energyDrain":  0,
-                                     "radiation":  0,
+                                     "heat":  0,
                                      "total":  130,
-                                     "healthDrain":  0,
+                                     "toxin":  0,
                                      "blast":  0,
                                      "void":  0
                                  },
+                      "range":  null,
+                      "heavyAttackDamage":  null,
+                      "sentinel":  null,
+                      "heavySlamRadialDamage":  null,
+                      "comboDuration":  null,
+                      "slideAttack":  null,
+                      "windUp":  null,
+                      "followThrough":  null,
+                      "slamAttack":  null,
                       "damagePerShot":  [
                                             26,
                                             26,
@@ -151,20 +164,7 @@
                                             0,
                                             0
                                         ],
-                      "range":  null,
-                      "drops":  [
-                                    null
-                                ],
-                      "heavyAttackDamage":  null,
-                      "followThrough":  null,
-                      "comboDuration":  null,
-                      "heavySlamRadialDamage":  null,
-                      "stancePolarity":  null,
-                      "slideAttack":  null,
-                      "windUp":  null,
-                      "slamRadius":  null,
-                      "slamAttack":  null,
-                      "heavySlamRadius":  null
+                      "heavySlamAttack":  null
                   },
     "aliases":  [
                     "/Lotus/Weapons/Tenno/LongGuns/PrimeRauta/PrimeRauta"
@@ -177,7 +177,7 @@
     "relationships":  [
 
                       ],
-    "description":  "The iron of Kullervo Prime\u0027s signature shotgun is transmuted to gleaming gold, boasting massively increased status chance and magazine size.",
+    "id":  "weapon.rauta-prime",
     "release":  {
                     "releaseDate":  "2026-12-09",
                     "introduced":  {
@@ -199,10 +199,9 @@
                   "polarities":  [
                                      "vazarin"
                                  ],
-                  "masterable":  true,
                   "tradable":  false,
-                  "trigger":  "Semi",
                   "disposition":  4,
+                  "magazineSize":  8,
                   "fireRate":  0.80000007,
                   "critMultiplier":  2,
                   "totalDamage":  130,
@@ -210,12 +209,13 @@
                   "masteryReq":  14,
                   "reloadTime":  1.2,
                   "estimatedVaultDate":  "2028-09-09",
-                  "slot":  "primary",
+                  "trigger":  "Semi",
                   "critChance":  0.1,
-                  "magazineSize":  8,
+                  "slot":  "primary",
+                  "masterable":  true,
                   "weaponClass":  "Rifle",
-                  "vaultDate":  null,
                   "statusChance":  0.30000001,
+                  "vaultDate":  null,
                   "multishot":  10
               }
 }

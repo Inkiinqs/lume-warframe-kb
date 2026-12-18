@@ -1,5 +1,5 @@
 {
-    "id":  "weapon.vitrica-prime",
+    "description":  "The fearsome blade of Nihil, now bound about with Orokin gold, shares in Kullervo Prime\u0027s chance at redemption.",
     "sources":  [
                     {
                         "type":  "static-import",
@@ -13,7 +13,9 @@
                   "Converted from WFCD melee static data."
               ],
     "mechanics":  {
-                      "heavySlamAttack":  363,
+                      "drops":  [
+                                    null
+                                ],
                       "crafting":  {
                                        "buildTime":  43200,
                                        "buildPrice":  15000,
@@ -136,12 +138,13 @@
                                   ],
                       "damageTypes":  null,
                       "slamRadialDamage":  726,
+                      "slamRadius":  8,
                       "blockingAngle":  60,
-                      "sentinel":  null,
+                      "heavySlamRadius":  9,
+                      "stancePolarity":  "vazarin",
                       "damage":  {
                                      "tau":  0,
                                      "impact":  108.9,
-                                     "heat":  0,
                                      "gas":  0,
                                      "corrosive":  0,
                                      "electricity":  0,
@@ -151,16 +154,26 @@
                                      "cold":  0,
                                      "cinematic":  0,
                                      "viral":  0,
-                                     "toxin":  0,
+                                     "radiation":  0,
+                                     "healthDrain":  0,
                                      "puncture":  108.9,
                                      "shieldDrain":  0,
                                      "energyDrain":  0,
-                                     "radiation":  0,
+                                     "heat":  0,
                                      "total":  363,
-                                     "healthDrain":  0,
+                                     "toxin":  0,
                                      "blast":  0,
                                      "void":  0
                                  },
+                      "range":  2.9000001,
+                      "heavyAttackDamage":  2178,
+                      "sentinel":  null,
+                      "heavySlamRadialDamage":  1089,
+                      "comboDuration":  10,
+                      "slideAttack":  726,
+                      "windUp":  1.1,
+                      "followThrough":  0.60000002,
+                      "slamAttack":  1089,
                       "damagePerShot":  [
                                             108.9,
                                             108.9,
@@ -186,20 +199,7 @@
                                             0,
                                             0
                                         ],
-                      "range":  2.9000001,
-                      "drops":  [
-                                    null
-                                ],
-                      "heavyAttackDamage":  2178,
-                      "followThrough":  0.60000002,
-                      "comboDuration":  10,
-                      "heavySlamRadialDamage":  1089,
-                      "stancePolarity":  "vazarin",
-                      "slideAttack":  726,
-                      "windUp":  1.1,
-                      "slamRadius":  8,
-                      "slamAttack":  1089,
-                      "heavySlamRadius":  9
+                      "heavySlamAttack":  363
                   },
     "aliases":  [
                     "/Lotus/Weapons/Tenno/Melee/Swords/PrimeVitrica/PrimeVitrica"
@@ -212,7 +212,7 @@
     "relationships":  [
 
                       ],
-    "description":  "The fearsome blade of Nihil, now bound about with Orokin gold, shares in Kullervo Prime\u0027s chance at redemption.",
+    "id":  "weapon.vitrica-prime",
     "release":  {
                     "releaseDate":  "2026-12-09",
                     "introduced":  {
@@ -236,10 +236,9 @@
                                      "madurai",
                                      "vazarin"
                                  ],
-                  "masterable":  true,
                   "tradable":  false,
-                  "trigger":  null,
                   "disposition":  4,
+                  "magazineSize":  null,
                   "fireRate":  0.83333337,
                   "critMultiplier":  3,
                   "totalDamage":  363,
@@ -247,12 +246,13 @@
                   "masteryReq":  17,
                   "reloadTime":  null,
                   "estimatedVaultDate":  "2028-09-09",
-                  "slot":  "melee",
+                  "trigger":  null,
                   "critChance":  0.23,
-                  "magazineSize":  null,
+                  "slot":  "melee",
+                  "masterable":  true,
                   "weaponClass":  "Melee",
-                  "vaultDate":  null,
                   "statusChance":  0.43000001,
+                  "vaultDate":  null,
                   "multishot":  null
               }
 }
