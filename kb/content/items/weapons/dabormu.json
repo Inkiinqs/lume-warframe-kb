@@ -1,5 +1,5 @@
 {
-    "description":  "Sweep foes away with these titanic tonfas, a lethal balance of Entrati ingenuity and Sentient morphology. Slide attacks launch an orb that knocks enemies to the ground and inflicts heavy \u003cDT_SENTIENT_COLOR\u003eTau Status Effect on contact, while its beams sweep the area and ensure none remain untouched.",
+    "id":  "weapon.dabormu",
     "sources":  [
                     {
                         "type":  "static-import",
@@ -109,13 +109,12 @@
                                   ],
                       "damageTypes":  null,
                       "slamRadialDamage":  430,
-                      "slamRadius":  8,
                       "blockingAngle":  60,
-                      "heavySlamRadius":  9,
-                      "stancePolarity":  null,
+                      "followThrough":  0.60000002,
                       "damage":  {
                                      "tau":  0,
                                      "impact":  0,
+                                     "heat":  0,
                                      "gas":  0,
                                      "corrosive":  0,
                                      "electricity":  0,
@@ -125,26 +124,16 @@
                                      "cold":  0,
                                      "cinematic":  0,
                                      "viral":  0,
-                                     "radiation":  0,
-                                     "healthDrain":  0,
+                                     "toxin":  0,
                                      "puncture":  53.75,
                                      "shieldDrain":  0,
                                      "energyDrain":  0,
-                                     "heat":  0,
+                                     "radiation":  0,
                                      "total":  215,
-                                     "toxin":  0,
+                                     "healthDrain":  0,
                                      "blast":  0,
                                      "void":  0
                                  },
-                      "range":  3,
-                      "heavyAttackDamage":  860,
-                      "sentinel":  null,
-                      "heavySlamRadialDamage":  645,
-                      "comboDuration":  5,
-                      "slideAttack":  430,
-                      "windUp":  0.69999999,
-                      "followThrough":  0.60000002,
-                      "slamAttack":  430,
                       "damagePerShot":  [
                                             0,
                                             53.75,
@@ -170,6 +159,17 @@
                                             0,
                                             0
                                         ],
+                      "range":  3,
+                      "heavyAttackDamage":  860,
+                      "sentinel":  null,
+                      "comboDuration":  5,
+                      "heavySlamRadialDamage":  645,
+                      "stancePolarity":  null,
+                      "slideAttack":  430,
+                      "windUp":  0.69999999,
+                      "slamRadius":  8,
+                      "slamAttack":  430,
+                      "heavySlamRadius":  9,
                       "heavySlamAttack":  860
                   },
     "aliases":  [
@@ -183,7 +183,7 @@
     "relationships":  [
 
                       ],
-    "id":  "weapon.dabormu",
+    "description":  "Sweep foes away with these titanic tonfas, a lethal balance of Entrati ingenuity and Sentient morphology. Slide attacks launch an orb that knocks enemies to the ground and inflicts heavy \u003cDT_SENTIENT_COLOR\u003eTau Status Effect on contact, while its beams sweep the area and ensure none remain untouched.",
     "release":  {
                     "releaseDate":  "2026-12-09",
                     "introduced":  {
@@ -207,7 +207,6 @@
                                  ],
                   "tradable":  false,
                   "disposition":  4,
-                  "magazineSize":  null,
                   "fireRate":  1.1666667,
                   "critMultiplier":  2.7,
                   "totalDamage":  215,
@@ -217,8 +216,9 @@
                   "estimatedVaultDate":  null,
                   "trigger":  null,
                   "critChance":  0.18000001,
-                  "slot":  "melee",
+                  "magazineSize":  null,
                   "masterable":  true,
+                  "slot":  "melee",
                   "weaponClass":  "Rifle",
                   "statusChance":  0.24000001,
                   "vaultDate":  null,
