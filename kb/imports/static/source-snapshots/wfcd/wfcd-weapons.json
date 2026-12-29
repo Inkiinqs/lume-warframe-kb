@@ -20066,6 +20066,11 @@
                                               "shot_type":  "Projectile",
                                               "shot_speed":  250,
                                               "flight":  250,
+                                              "falloff":  {
+                                                              "start":  400,
+                                                              "end":  600,
+                                                              "reduction":  0.5
+                                                          },
                                               "damage":  {
                                                              "electricity":  525
                                                          }
@@ -29510,13 +29515,13 @@
         "name":  "Rauta Prime",
         "summary":  "The iron of Kullervo Prime\u0027s signature shotgun is transmuted to gleaming gold, boasting massively increased status chance and magazine size.",
         "description":  "The iron of Kullervo Prime\u0027s signature shotgun is transmuted to gleaming gold, boasting massively increased status chance and magazine size.",
-        "subCategory":  "primary-rifle",
+        "subCategory":  "primary-shotgun",
         "aliases":  [
                         "/Lotus/Weapons/Tenno/LongGuns/PrimeRauta/PrimeRauta"
                     ],
         "stats":  {
                       "slot":  "primary",
-                      "weaponClass":  "Rifle",
+                      "weaponClass":  "Shotgun",
                       "masteryReq":  14,
                       "trigger":  "Semi",
                       "fireRate":  0.80000007,
@@ -41853,6 +41858,8 @@
                                               "crit_mult":  2.3,
                                               "status_chance":  11,
                                               "shot_type":  "Projectile",
+                                              "shot_speed":  150,
+                                              "flight":  150,
                                               "falloff":  {
                                                               "start":  20,
                                                               "end":  30,
@@ -41870,6 +41877,8 @@
                                               "crit_mult":  2.3,
                                               "status_chance":  31,
                                               "shot_type":  "Projectile",
+                                              "shot_speed":  125,
+                                              "flight":  125,
                                               "damage":  {
                                                              "impact":  192,
                                                              "puncture":  48
@@ -73902,7 +73911,7 @@
                                               "crit_mult":  2,
                                               "status_chance":  40,
                                               "charge_time":  0.6,
-                                              "shot_type":  "Hitscan",
+                                              "shot_type":  "Hit-Scan",
                                               "damage":  {
                                                              "impact":  160,
                                                              "puncture":  240
@@ -74100,7 +74109,7 @@
                                               "crit_mult":  2.4,
                                               "status_chance":  40,
                                               "charge_time":  0.6,
-                                              "shot_type":  "Hitscan",
+                                              "shot_type":  "Hit-Scan",
                                               "damage":  {
                                                              "impact":  200,
                                                              "puncture":  300
@@ -75103,7 +75112,7 @@
                                                               "reduction":  0.3
                                                           },
                                               "damage":  {
-                                                             "electricity":  378
+                                                             "electricity":  390
                                                          }
                                           }
                                       ],
@@ -77082,7 +77091,7 @@
                                               "shot_type":  "AoE",
                                               "falloff":  {
                                                               "start":  0,
-                                                              "end":  7,
+                                                              "end":  8,
                                                               "reduction":  0.3
                                                           },
                                               "damage":  {
@@ -77976,7 +77985,7 @@
                                               "shot_type":  "AoE",
                                               "falloff":  {
                                                               "start":  0,
-                                                              "end":  8,
+                                                              "end":  7,
                                                               "reduction":  0.3
                                                           },
                                               "damage":  {
@@ -78892,7 +78901,7 @@
                                                              "impact":  70,
                                                              "electricity":  60
                                                          },
-                                              "slide":  "170"
+                                              "slide":  "130"
                                           },
                                           {
                                               "name":  "Slam Attack",
@@ -80268,7 +80277,7 @@
                                               "shot_type":  "AoE",
                                               "falloff":  {
                                                               "start":  0,
-                                                              "end":  8,
+                                                              "end":  7,
                                                               "reduction":  0.5
                                                           },
                                               "damage":  {
@@ -80975,7 +80984,7 @@
                                                              "puncture":  75,
                                                              "corrosive":  120
                                                          },
-                                              "slide":  "520"
+                                              "slide":  "570"
                                           },
                                           {
                                               "name":  "Corrosive Wave",
@@ -81809,7 +81818,7 @@
                                                              "puncture":  55,
                                                              "viral":  92
                                                          },
-                                              "slide":  "524"
+                                              "slide":  "540"
                                           },
                                           {
                                               "name":  "Throw",
@@ -83178,13 +83187,13 @@
         "name":  "Dabormu",
         "summary":  "Sweep foes away with these titanic tonfas, a lethal balance of Entrati ingenuity and Sentient morphology. Slide attacks launch an orb that knocks enemies to the ground and inflicts heavy \u003cDT_SENTIENT_COLOR\u003eTau Status Effect on contact, while its beams sweep the area and ensure none remain untouched.",
         "description":  "Sweep foes away with these titanic tonfas, a lethal balance of Entrati ingenuity and Sentient morphology. Slide attacks launch an orb that knocks enemies to the ground and inflicts heavy \u003cDT_SENTIENT_COLOR\u003eTau Status Effect on contact, while its beams sweep the area and ensure none remain untouched.",
-        "subCategory":  "melee-rifle",
+        "subCategory":  "melee-melee",
         "aliases":  [
                         "/Lotus/Weapons/Sentients/SentEntTonfa/SentEntTonfaWeapon"
                     ],
         "stats":  {
                       "slot":  "melee",
-                      "weaponClass":  "Rifle",
+                      "weaponClass":  "Melee",
                       "masteryReq":  14,
                       "trigger":  null,
                       "fireRate":  1.1666667,
@@ -83850,7 +83859,7 @@
                           "wiki":  {
                                        "available":  true,
                                        "url":  "https://wiki.warframe.com/w/Dark_Dagger",
-                                       "thumbnail":  "https://wiki.warframe.com/images/DarkDagger.png?7fd23",
+                                       "thumbnail":  null,
                                        "imageName":  "DarkDagger.png"
                                    }
                       },
@@ -85744,9 +85753,9 @@
                                               "crit_mult":  2,
                                               "status_chance":  18,
                                               "damage":  {
-                                                             "impact":  46.4,
+                                                             "impact":  46.35,
                                                              "slash":  154.5,
-                                                             "puncture":  108.1
+                                                             "puncture":  108.15
                                                          }
                                           }
                                       ],
@@ -88690,13 +88699,13 @@
         "name":  "Dual Viciss",
         "summary":  "Reap what the Techrot have sown with this vicious pair of Scaldra hand-scythes.",
         "description":  "Reap what the Techrot have sown with this vicious pair of Scaldra hand-scythes.",
-        "subCategory":  "melee-rifle",
+        "subCategory":  "melee-melee",
         "aliases":  [
                         "/Lotus/Weapons/Lasria/LasGooSickle/LasGooSicklePlayerWeapon"
                     ],
         "stats":  {
                       "slot":  "melee",
-                      "weaponClass":  "Rifle",
+                      "weaponClass":  "Melee",
                       "masteryReq":  14,
                       "trigger":  null,
                       "fireRate":  1,
@@ -89529,7 +89538,7 @@
                                               "shot_type":  "AoE",
                                               "falloff":  {
                                                               "start":  0,
-                                                              "end":  8,
+                                                              "end":  9,
                                                               "reduction":  0.3
                                                           },
                                               "damage":  {
@@ -89651,13 +89660,13 @@
         "name":  "Ekhein",
         "summary":  "Wield the timeless power of this mighty hammer. Heavy Attacks performed with Ekhein temporarily increase its Damage and Attack Speed.",
         "description":  "Wield the timeless power of this mighty hammer. Heavy Attacks performed with Ekhein temporarily increase its Damage and Attack Speed.",
-        "subCategory":  "melee-rifle",
+        "subCategory":  "melee-melee",
         "aliases":  [
                         "/Lotus/Weapons/Thanotech/EntSphereHammer/EntSphereHammer"
                     ],
         "stats":  {
                       "slot":  "melee",
-                      "weaponClass":  "Rifle",
+                      "weaponClass":  "Melee",
                       "masteryReq":  10,
                       "trigger":  null,
                       "fireRate":  0.76666671,
@@ -92195,7 +92204,7 @@
                                                               "reduction":  0.3
                                                           },
                                               "damage":  {
-                                                             "electricity":  750
+                                                             "electricity":  690
                                                          }
                                           }
                                       ],
@@ -93811,7 +93820,7 @@
                                                               "reduction":  0.5
                                                           },
                                               "damage":  {
-                                                             "impact":  702
+                                                             "impact":  468
                                                          }
                                           },
                                           {
@@ -93827,7 +93836,7 @@
                                                               "reduction":  0.3
                                                           },
                                               "damage":  {
-                                                             "blast":  1170
+                                                             "blast":  702
                                                          }
                                           }
                                       ],
@@ -96624,7 +96633,7 @@
                                               "shot_type":  "AoE",
                                               "falloff":  {
                                                               "start":  0,
-                                                              "end":  8,
+                                                              "end":  9,
                                                               "reduction":  0.3
                                                           },
                                               "damage":  {
@@ -99680,7 +99689,7 @@
                                               "shot_type":  "AoE",
                                               "falloff":  {
                                                               "start":  0,
-                                                              "end":  6,
+                                                              "end":  7,
                                                               "reduction":  0.3
                                                           },
                                               "damage":  {
@@ -107499,7 +107508,7 @@
                                                               "reduction":  0.5
                                                           },
                                               "damage":  {
-                                                             "impact":  240
+                                                             "impact":  422
                                                          }
                                           },
                                           {
@@ -107515,7 +107524,7 @@
                                                               "reduction":  0.3
                                                           },
                                               "damage":  {
-                                                             "blast":  360
+                                                             "blast":  633
                                                          }
                                           }
                                       ],
@@ -109199,13 +109208,13 @@
         "name":  "Mk1-Bo",
         "summary":  "The MK1-Bo is the standard issue staff weapon for all Tenno.",
         "description":  "The MK1-Bo is the standard issue staff weapon for all Tenno.",
-        "subCategory":  "melee-rifle",
+        "subCategory":  "melee-melee",
         "aliases":  [
                         "/Lotus/Weapons/MK1Series/MK1Bo"
                     ],
         "stats":  {
                       "slot":  "melee",
-                      "weaponClass":  "Rifle",
+                      "weaponClass":  "Melee",
                       "masteryReq":  0,
                       "trigger":  null,
                       "fireRate":  1,
@@ -109399,13 +109408,13 @@
         "name":  "Mk1-Furax",
         "summary":  "The MK1-Furax is the standard issue fist weapon for all Tenno.",
         "description":  "The MK1-Furax is the standard issue fist weapon for all Tenno.",
-        "subCategory":  "melee-rifle",
+        "subCategory":  "melee-melee",
         "aliases":  [
                         "/Lotus/Weapons/MK1Series/MK1Furax"
                     ],
         "stats":  {
                       "slot":  "melee",
-                      "weaponClass":  "Rifle",
+                      "weaponClass":  "Melee",
                       "masteryReq":  0,
                       "trigger":  null,
                       "fireRate":  1,
@@ -114107,7 +114116,7 @@
                                               "shot_type":  "AoE",
                                               "falloff":  {
                                                               "start":  0,
-                                                              "end":  7,
+                                                              "end":  8,
                                                               "reduction":  0.3
                                                           },
                                               "damage":  {
@@ -114230,13 +114239,13 @@
         "name":  "Paracesis",
         "summary":  "The Sentient slayer. An offering from Ballas.",
         "description":  "The Sentient slayer. An offering from Ballas.",
-        "subCategory":  "melee-rifle",
+        "subCategory":  "melee-melee",
         "aliases":  [
                         "/Lotus/Weapons/Orokin/BallasSword/BallasSwordWeapon"
                     ],
         "stats":  {
                       "slot":  "melee",
-                      "weaponClass":  "Rifle",
+                      "weaponClass":  "Melee",
                       "masteryReq":  10,
                       "trigger":  null,
                       "fireRate":  0.91666669,
@@ -117874,13 +117883,13 @@
         "name":  "Prisma Skana",
         "summary":  "Forged from raw prisma crystals and infused with Void energy, this blade\u0027s pristine edge is honed razor-sharp to eviscerate even the most deadly of foes.",
         "description":  "Forged from raw prisma crystals and infused with Void energy, this blade\u0027s pristine edge is honed razor-sharp to eviscerate even the most deadly of foes.",
-        "subCategory":  "melee-rifle",
+        "subCategory":  "melee-melee",
         "aliases":  [
                         "/Lotus/Weapons/VoidTrader/PrismaSkana"
                     ],
         "stats":  {
                       "slot":  "melee",
-                      "weaponClass":  "Rifle",
+                      "weaponClass":  "Melee",
                       "masteryReq":  8,
                       "trigger":  null,
                       "fireRate":  1,
@@ -118073,13 +118082,13 @@
         "name":  "Prova",
         "summary":  "The Prova is a Melee Weapon that delivers a high-intensity shock to its target.",
         "description":  "The Prova is a Melee Weapon that delivers a high-intensity shock to its target.",
-        "subCategory":  "melee-rifle",
+        "subCategory":  "melee-melee",
         "aliases":  [
                         "/Lotus/Weapons/ClanTech/Energy/ElectroProd"
                     ],
         "stats":  {
                       "slot":  "melee",
-                      "weaponClass":  "Rifle",
+                      "weaponClass":  "Melee",
                       "masteryReq":  3,
                       "trigger":  null,
                       "fireRate":  1,
@@ -118313,13 +118322,13 @@
         "name":  "Prova Vandal",
         "summary":  "A customized version of the vicious Prova, with metallic finish and Lotus decal.",
         "description":  "A customized version of the vicious Prova, with metallic finish and Lotus decal.",
-        "subCategory":  "melee-rifle",
+        "subCategory":  "melee-melee",
         "aliases":  [
                         "/Lotus/Weapons/ClanTech/Energy/VandalElectroProd"
                     ],
         "stats":  {
                       "slot":  "melee",
-                      "weaponClass":  "Rifle",
+                      "weaponClass":  "Melee",
                       "masteryReq":  8,
                       "trigger":  null,
                       "fireRate":  1,
@@ -119724,13 +119733,13 @@
         "name":  "Rain \u0026 Shine",
         "summary":  "Deadly as a Fornax downpour, the only shine Brysko\u0027s signature fist weapons know is the bruises they leave behind.",
         "description":  "Deadly as a Fornax downpour, the only shine Brysko\u0027s signature fist weapons know is the bruises they leave behind.",
-        "subCategory":  "melee-rifle",
+        "subCategory":  "melee-melee",
         "aliases":  [
                         "/Lotus/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeaponPlayer"
                     ],
         "stats":  {
                       "slot":  "melee",
-                      "weaponClass":  "Rifle",
+                      "weaponClass":  "Melee",
                       "masteryReq":  14,
                       "trigger":  null,
                       "fireRate":  1.1166667,
@@ -121695,13 +121704,13 @@
         "name":  "Ruvox",
         "summary":  "Albrecht\u0027s Void experiments revealed the true destructive potential of this fist weapon. In Incarnon form, perform Heavy Slams to impale nearby enemies with spikes.",
         "description":  "Albrecht\u0027s Void experiments revealed the true destructive potential of this fist weapon. In Incarnon form, perform Heavy Slams to impale nearby enemies with spikes.",
-        "subCategory":  "melee-rifle",
+        "subCategory":  "melee-melee",
         "aliases":  [
                         "/Lotus/Weapons/Thanotech/EntFistIncarnon/EntFistIncarnon"
                     ],
         "stats":  {
                       "slot":  "melee",
-                      "weaponClass":  "Rifle",
+                      "weaponClass":  "Melee",
                       "masteryReq":  14,
                       "trigger":  null,
                       "fireRate":  1,
@@ -122783,7 +122792,7 @@
                           "wiki":  {
                                        "available":  true,
                                        "url":  "https://wiki.warframe.com/w/Sarofang_Prime",
-                                       "thumbnail":  "https://wiki.warframe.com/images/SarofangPrime.png?a466a",
+                                       "thumbnail":  null,
                                        "imageName":  "SarofangPrime.png"
                                    }
                       },
@@ -123041,7 +123050,7 @@
                           "wiki":  {
                                        "available":  true,
                                        "url":  "https://wiki.warframe.com/w/Sarpa",
-                                       "thumbnail":  "https://wiki.warframe.com/images/Sarpa.png?5a43c",
+                                       "thumbnail":  null,
                                        "imageName":  "Sarpa.png"
                                    }
                       },
@@ -126349,7 +126358,7 @@
                                                              "slash":  84,
                                                              "puncture":  18
                                                          },
-                                              "slide":  "75"
+                                              "slide":  "120"
                                           },
                                           {
                                               "name":  "Slam Attack",
@@ -126617,7 +126626,7 @@
                                               "shot_type":  "AoE",
                                               "falloff":  {
                                                               "start":  0,
-                                                              "end":  8,
+                                                              "end":  7,
                                                               "reduction":  0.3
                                                           },
                                               "damage":  {
@@ -127288,7 +127297,7 @@
                                                               "reduction":  0.5
                                                           },
                                               "damage":  {
-                                                             "toxin":  168
+                                                             "toxin":  336
                                                          }
                                           },
                                           {
@@ -128741,7 +128750,7 @@
                                                               "reduction":  0.3
                                                           },
                                               "damage":  {
-                                                             "blast":  522
+                                                             "blast":  591
                                                          }
                                           }
                                       ],
@@ -130593,7 +130602,7 @@
                                               "shot_type":  "AoE",
                                               "falloff":  {
                                                               "start":  0,
-                                                              "end":  9,
+                                                              "end":  8,
                                                               "reduction":  0.3
                                                           },
                                               "damage":  {
@@ -134059,13 +134068,13 @@
         "name":  "Venato",
         "summary":  "Caliban’s signature scythe, forged from a limb wrenched off a fallen Eidolon centuries ago. 50% increased Melee Combo Counter Chance when wielded by Caliban.",
         "description":  "Caliban’s signature scythe, forged from a limb wrenched off a fallen Eidolon centuries ago. 50% increased Melee Combo Counter Chance when wielded by Caliban.",
-        "subCategory":  "melee-rifle",
+        "subCategory":  "melee-melee",
         "aliases":  [
                         "/Lotus/Weapons/Sentients/SentJointedScythe/SentJointedScytheWeapon"
                     ],
         "stats":  {
                       "slot":  "melee",
-                      "weaponClass":  "Rifle",
+                      "weaponClass":  "Melee",
                       "masteryReq":  9,
                       "trigger":  null,
                       "fireRate":  1.0833334,
@@ -134265,7 +134274,7 @@
                           "wiki":  {
                                        "available":  true,
                                        "url":  "https://wiki.warframe.com/w/Venato",
-                                       "thumbnail":  "https://wiki.warframe.com/images/Venato.png?56f40",
+                                       "thumbnail":  null,
                                        "imageName":  "SentJointedScytheWeapon.png"
                                    }
                       },
@@ -134496,7 +134505,7 @@
                           "wiki":  {
                                        "available":  true,
                                        "url":  "https://wiki.warframe.com/w/Venato_Prime",
-                                       "thumbnail":  "https://wiki.warframe.com/images/VenatoPrime.png?eb0e1",
+                                       "thumbnail":  null,
                                        "imageName":  "VenatoPrime.png"
                                    }
                       },
@@ -136803,7 +136812,7 @@
                                                               "reduction":  0.5
                                                           },
                                               "damage":  {
-                                                             "impact":  500
+                                                             "impact":  540
                                                          }
                                           },
                                           {
@@ -137273,7 +137282,7 @@
                                                              "slash":  176,
                                                              "puncture":  44
                                                          },
-                                              "slide":  "500"
+                                              "slide":  "440"
                                           },
                                           {
                                               "name":  "Slam Attack",
@@ -137839,7 +137848,7 @@
                                                              "slash":  68,
                                                              "heat":  150
                                                          },
-                                              "slide":  "260"
+                                              "slide":  "596"
                                           },
                                           {
                                               "name":  "Attacks While Disc Deployed",
@@ -138973,8 +138982,8 @@
                                               "crit_mult":  3,
                                               "status_chance":  20,
                                               "shot_type":  "Projectile",
-                                              "shot_speed":  120,
-                                              "flight":  120,
+                                              "shot_speed":  400,
+                                              "flight":  400,
                                               "damage":  {
                                                              "impact":  230,
                                                              "heat":  330
@@ -138988,11 +138997,11 @@
                                               "status_chance":  20,
                                               "charge_time":  0.5,
                                               "shot_type":  "Projectile",
-                                              "shot_speed":  140,
-                                              "flight":  140,
+                                              "shot_speed":  400,
+                                              "flight":  400,
                                               "falloff":  {
-                                                              "start":  100,
-                                                              "end":  200,
+                                                              "start":  600,
+                                                              "end":  1200,
                                                               "reduction":  0.5
                                                           },
                                               "damage":  {
@@ -139080,7 +139089,7 @@
                                     ],
                           "wiki":  {
                                        "available":  true,
-                                       "url":  "https://wiki.warframe.com/w/Corvas_Prime_(Atmosphere)",
+                                       "url":  "https://wiki.warframe.com/w/Corvas_Prime",
                                        "thumbnail":  "https://wiki.warframe.com/images/CorvasPrime.png?290fd",
                                        "imageName":  "CorvasPrime.png"
                                    }
